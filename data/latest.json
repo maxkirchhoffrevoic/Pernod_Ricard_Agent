@@ -1,6 +1,6 @@
 {
   "company": "Pernod Ricard",
-  "generated_at": "2026-12-16T16:23:07Z",
+  "generated_at": "2026-12-17T11:59:25Z",
   "signals": [
     {
       "type": "summary",
@@ -14,6 +14,11 @@
     }
   ],
   "sources": [
+    {
+      "url": "https://www.pernod-ricard.com/en/media/result-option-payment-balance-fy26-dividend-shares",
+      "title": "Result of the option for payment of the balance of the FY26 dividend in shares",
+      "source": "newsroom"
+    },
     {
       "url": "https://www.pernod-ricard.com/en/media/annual-combined-shareholders-meeting-20-november-2026",
       "title": "Annual Combined Shareholders’ Meeting of 20 November 2026",
@@ -60,11 +65,6 @@
       "source": "newsroom"
     },
     {
-      "url": "https://www.pernod-ricard.com/en/media/filing-pernod-ricard-s-202526-universal-registration-document",
-      "title": "Filing of Pernod Ricard’s 2025/26 Universal Registration Document",
-      "source": "newsroom"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGFNODZtUGR2eVdIcnZrSUVPWlZNaVhueFQwNkIweTM5YjE2aWV0UTV1UXdQMDJLZUVyMUZzZF9EbDR2ZlBiUWJ1OTlGblRzTzF0TmM1eC1NQVhLVFhNUVkyWm5WVTJZX1NNMnQ1YnlfNEtWUWxnNFFnSHliaGZuNzFDUDRpdU9W?oc=5",
       "title": "Pernod Ricard: Konsensus der Analysten und Kursziel | 853373 | FR0000120693 - MarketScreener Deutschland",
       "source": "gnews:de:de"
@@ -80,8 +80,13 @@
       "source": "gnews:de:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GUTVwS2M3VTBldF94bGVUQ2VBV0J6NzJlZEZTekRPZHlycXV3WE13RWhxczlvdEVRWHZtQmtMTXlZQzhrNXJ0RGx6RTdSclFDNFo4SUxhSEdJR0NUanF2c2RxRGVubkxh?oc=5",
-      "title": "Pernod Ricard News aktuell: Indien-Tochter vor Milliarden-Börsengang - AktienCheck.de",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0N4NnRFVldFR1RVeWxmcXhZYTlBdkhnRGwxelhLUlVOMUg4MmVUVHBZekYxVm1SMmJ5V2xJOTJzeDZDb0I4bTFZeWNzRmlMQ1ByT3ZQNENIVGFSVXJSNDRzR3lTOTVxY29lOTZFX0FKenlsbGM1MnpzWXR6c05WcG1QZWFTSUVzS1NpQndhdw?oc=5",
+      "title": "Pernod-Ricard-Aktie ist CAC40 Gewinner des Tages: +1,12 % – Cognac und Whisky als Fluchtburg - AktienCheck.de",
+      "source": "gnews:de:de"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMF9oM21XRkp4cldkM2xGdzZkYUxYLWt2Vk5feXdnWUdrQ2hoY2VVb0VWMUVnNnZBTldGMmE3c2JiRmNiOGExTEVvaU5fUV9uU190eWZidHVVQTdKSHlRRHV1dlNLZGg1ZWVUcHhyQkJpeV9qZUF6X3M1MGZUZ01mbFV5OXZfUC16cm1QYV9tVmtnbDZGZ1NPdExBbTFKbG1hLVHSAacBQVVfeXFMUHZQU3dUWjVkaUphdnNuYlJuR0dtV1hTQkFZRFhKZjMyNE82SkRuQ1IxOU1NYU1hc1ozYlo1Y1JYT2hjVlZTZmxHbWQwMUtXbVZiVGZLUUFWbVZOcVYxNG5aQXI1UENUUGJjal93WnZ2SUlXbEJLN2VlZXY2Mm5fNkZnUTJLX0MzNUtOVXRSVVVzaG9HeEw4QVZiYldLclNURjB1QXlwOVE?oc=5",
+      "title": "BOTSI®-Advisor Hochstufung Pernod Ricard von Rang 1226 auf ... - boerse.de",
       "source": "gnews:de:de"
     },
     {
@@ -90,8 +95,13 @@
       "source": "gnews:de:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0N4NnRFVldFR1RVeWxmcXhZYTlBdkhnRGwxelhLUlVOMUg4MmVUVHBZekYxVm1SMmJ5V2xJOTJzeDZDb0I4bTFZeWNzRmlMQ1ByT3ZQNENIVGFSVXJSNDRzR3lTOTVxY29lOTZFX0FKenlsbGM1MnpzWXR6c05WcG1QZWFTSUVzS1NpQndhdw?oc=5",
-      "title": "Pernod-Ricard-Aktie ist CAC40 Gewinner des Tages: +1,12 % – Cognac und Whisky als Fluchtburg - AktienCheck.de",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtMkhJeHN2OWlXS2RSRUVZc05aNG9UdlBKRjdfMnIxbXZULTJoQjhUUk9uTVlYNFVfNHpqbndQNzhQQTZLQlhWM0hua1c0b0xfTWdfQ2hfV3hyWmZTSVZ5V0xJMXJRck9PZGVNd1BPTQ?oc=5",
+      "title": "BE8KPJ | Open-End Turbo-Optionsschein auf Pernod-Ricard von Vontobel | DE000BE8KPJ3 - Finanzen.net",
+      "source": "gnews:de:de"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GUTVwS2M3VTBldF94bGVUQ2VBV0J6NzJlZEZTekRPZHlycXV3WE13RWhxczlvdEVRWHZtQmtMTXlZQzhrNXJ0RGx6RTdSclFDNFo4SUxhSEdJR0NUanF2c2RxRGVubkxh?oc=5",
+      "title": "Pernod Ricard News aktuell: Indien-Tochter vor Milliarden-Börsengang - AktienCheck.de",
       "source": "gnews:de:de"
     },
     {
@@ -105,28 +115,18 @@
       "source": "gnews:de:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ1FuTi1jT1d0Ymx2U1lWdWo4MXFTNlRHVFVpbmpkM0RjRERvUDc0WVVqeldDQ3htRW1xUEluUUlvbDhUNjhiMUE2WHdCY2tqVEVwd1RPQ1RfNnFscUZvVXhHNk1DVkpEamtUenFnZndvSTlURF9WX3Q4bUNYR0R5d1RnVnVyeDByQjlfaUo4a0dIbDZObUxlVkV0VDJLTXZhLVlrcnZzemFIcnZUNDA0ekp6V2VzQ0RXeGNLZ2VoVzZEM1lHTHoySW1kdUR4bEVpQi1IQjZwcDVTQU1n?oc=5",
-      "title": "Pernod Ricard zieht wegen Einfuhrzöllen auf Bulk-Scotch vor indisches Gericht - MarketScreener Deutschland",
-      "source": "gnews:de:de"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc2M5SkQxZmR6NUNkRFhyX1NkZkhobXhVUk04Q2ptaVYwSV9lVTJFV2VIb3pNU3hJclJzVzdFWmsxX0VVeGg1MEZuSG9NOFo1a09KNFlER09SWWdvSXdveFN6TnlZRU84V3FIN0dkXzhLMUg0Q2tPcXU2Mm9KSDJvY1AzQzctLTQ?oc=5",
-      "title": "Pernod Ricard Aktie: 162,5 Prozent Zoll auf Whisky-Konzentrat – wie gefährlich wird der Indien-Streit für Chivas und Absolut? CAC 40 - AktienCheck.de",
-      "source": "gnews:de:de"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjVjbE5XaXlfWEJFbE9BcXl6VEJ0bkRESVAtRG4zeURlVEExbWFUZVQ0MjBFTnltY3AyMW04Y0VhMWs2ZnVYdzNDN2t0cXo5eEg2RFF1Rm9vdDdVTGhaaHVWYXByM3NYeDYxc3dhQ0pFemQ3MkNCTTNPR1NGTlRRYUJrMWZzR0dEdGhOUmc5MUFDWFdkOWVoZkNJbw?oc=5",
       "title": "Marian Krause: Warum Education für den Premium-Genuss wichtig ist - about-drinks.com",
       "source": "gnews:at:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd0JsVFdsM3FUT0hUX1hNNExCNWJINno4anpldXZ1Umx5bnV4Q1Y5ZHRIZE9OWkJyWF9uS1ExWnBsNnl1OVQyNjlWU0R5T3BzWjJhbnprQ1JrZUYyVWJyZ3l4UmxXSHdQSzIxZXRueFhMTGtaMGF5VG9jUGxCUkw2ZG5TV1BvMVVPZHB2SmhQZWVTUWJZVDE5ZW9Lazg5N3dXUnNYeHZDT0JrWklyaFlPQlJ4RlNOTzA4eDZUMDRoQWx3TDVaZUUxeUxCdzdaa0ZPMVE?oc=5",
-      "title": "Pernod Ricard setzt seine Fokussierung mit Verkauf in Argentinien fort - MarketScreener Deutschland",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOU9qaXd3bnNkYkJuRWZCekQzbE16M2lQOW9KNkpJRjdJZlk5TkJCMjdyYkpEdjNLaWlXa2FIZlBfNkhvWHVSbjVfdXlCb3RHaDhrWlZ6MVBzNmhleFlTNE5YYzhsN3RRQ2dQcWRSWW5fSDhoNEw2NGlvM2lpNWFSY1QwY1phZlZyY0pwRW1ZNW9xamJpNmt4QWJaZGdsYTM1VDZGNGZ6Vl9iOGJaWkt5b0czV2xUTFVqSHZSbkFxdHhvdU5j?oc=5",
+      "title": "Pernod Ricard gibt 6,13 Mio. Aktien zur Dividendenzahlung aus - MarketScreener Deutschland",
       "source": "gnews:at:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNlFlUG5jSG9lY1d4NG1EVWt6STltb2Rfa013VWZ6di1fTno3b3UzY1ZIWXBhMHV4bVF1bXpyYmF2M2Vod3c2OVZBMTBRTWowdjNzNW05ZDgwN3pXVFJRdEVkVm5wYzMtblNiSmx3RXJtU0QteTB5aGp0NDlYWWVwWVFCUEdqQWJ2Z3NmUw?oc=5",
-      "title": "Pernod Ricard verstärkt Management-Team - AktienCheck.de",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeV93LUdlYkVVOXlpcEl2a1FOcmpzbmdZUGJQVXFsNjBCS3dxSkI2cFloNktjLUV0Mi1aQWx6UTFLNlpQa3UyYnNmS3pEb24yejE0NzBZbGtJVWNRYjA0cHdDVEgzNlRVMTFBTkJuQ2NGaVN2OVdEdjFDMmtBZktjcmI3ZWhtbUQ1U3lMNTFxRTBiNDAwQ0JyQ1RpWnpKMTYxQjZxUmh1UVhESXVhMnZud3pIaWdyTjNjbER4cFctRG5TNnVObFFPeGZRN3NLVE5HXzZTakJpSEVzWUZLRnB3dkNzUXlQZHJnV0pDQkd2UUh0ckE?oc=5",
+      "title": "Pernod Ricard India plant, im Dezember einen Börsengang im Volumen von 1.000 Mrd. USD anzumelden - MarketScreener Deutschland",
       "source": "gnews:at:de"
     },
     {
@@ -135,13 +135,13 @@
       "source": "gnews:ch:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQjNXbDZHWWNGS0cySGxrbXNvN0t0N1kwWWVyNFFJWnplVUFhY3ZKWXpqUS13NnBleHR5N3RvdTdRNmE4UEdBaG0zZjIwdlZOQnNmREFNeG50U1VtN1VCZ19uLWFrUHFjSXFBS01SWmQtMlJMYV9Hb20wbzlpcUNVUUh3NVplOXFKT1U2Nk5ZTXdtbXRnam00YW5ZbHRGUVhnbzY2OWo4aDF4YkxHMG9DS1JzeXdnMjBwMU9OSVNKSEdUbExWWkVmVFQ5RzhEUFVQaVZVdnVTZXU?oc=5",
-      "title": "Pernod Ricard bereitet Börsengang seiner indischen Tochtergesellschaft vor - MarketScreener Schweiz",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQX2tsMDlPbEhoQWVINWNGTFlXS1JHN1FmM3F3bUtiUE1FLU14bkh2NU1VVktwLXpCR0hZOG9EODBtaUhpLUplUFRsVmxvYmdpTHZMMFZyMXVjcGhWQVVBakUwc0lIQW82Xy14clhFdnFZaXVyLUh5b1BwYU5NRkRiSlUtUkhpSVZldm1MV2tRc1RocENoLXhLbXFVLURpLXNYRXFuSWdsNzhMRElZLTdXZkxKYVpxV1ZlTVR5X0NtamFwdElpUU9xRFUtZjdVcThSdlpJa2xxVUhyemg5SnJxbGU5cGp6dDBkRVJRZUMxUmkwU2xack1ZdFdnMnI1MVN4cW44?oc=5",
+      "title": "CAC 40-Papier Pernod Ricard-Aktie: So viel Verlust hätte ein Investment in Pernod Ricard von vor einem Jahr eingebracht - Finanzen.ch",
       "source": "gnews:ch:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbnhDbVFfWGU3SnJsbHJoWV9la0FJVGVVNGtNQzJtQS1SRjJuT1IyLTh0Tk1KS1JkMzlHejd1Z0tRNmM3SXdSWEFfdUdTY0V6Mk1lU1VsX2o5cmpXVF9ITFBHVm5WQ1Y3dUlLZFA5ZkllR1hpZ2U5Q09NSXJoVElScnVfYVFLN2FWaTVxaEdZa3JUX0daZHA0bDdTak9YU1ZlNGJ4WW9OenJwamw3N2p4RjdKNnlmZUlBTXBsMU9jcVpjeWF6VVJYLVl0aThQcWEzR0xDVW9PMVJDWVh4eGc3VUowdThwOWNiLVF5NC1LMU5ONWs?oc=5",
-      "title": "Pernod Ricard India plant, im Dezember einen Börsengang im Volumen von 1.000 Mrd. USD anzumelden - MarketScreener Schweiz",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOElMdm14Nm9vRmlUUlhGc04zcG81WTFwVDFWZnhET3ljaDdfNkZVT3NON2h5SkV2VlpNWjJpd21JZkxXa2tUdTktYzFXamVramFEU091VFM4aTBUQWlnNW9PdmItcXpLNG53XzBoUE1Qal9tZ0g2SG16by1ONHotZkQtbTNSdTBZamdaU2ROWW54dzUwRGJVTHh1WUltVTFPbVpIc3VnZ1BBVElmdlpIWm5jdEdNb2FSb1ZLNGhBYzNYY1pRQ3dRR1lmOEZISjhpR24yYktUS1g?oc=5",
+      "title": "Pernod Ricard bereitet Börsengang seiner indischen Tochtergesellschaft vor - MarketScreener Deutschland",
       "source": "gnews:ch:de"
     },
     {
@@ -155,8 +155,8 @@
       "source": "gnews:fr:fr"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3FBYlhwWmNFTzVRdDU3TFdHRkN1Q3BldG03SVZEVzUwaUdzYnloWTJhcmx2WW5RMTlrRWNmRm1JRlFFTGtmdWdueUZtaVVZNExpdS13a2ZBOWdWdDA1NFZubmJmb3lURFEwQjB2RjlhRHJiT2VGbzlCekg3cDh2aWZBQl9RQmpneTRXUDl3?oc=5",
-      "title": "Pernod Ricard gagne 2,55% - Boursier.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZktOc3FmRmFpb1J3UzJfZU15eXJCbkVTM1hCU2ZLUkZmT3RLMnhmRjdnYTEtVGV5cXBncFhDd2lBN0F5TVFtYkZ4OVhjN2drb1lhUm93NE4xcF9STVhobTM3amZLSzN3eXVRZmdhcEVZeXZpelE4WGJPb1h1aHZBSy1VUnJ0VVVhSjFtWTNOMnlCbVM2Ull0LXd4QmdORE5RVWp0Z05iNnBsLS0tdmhUMWNPZ0pJVGh4VS1CREZkSWpQZWF1RnRLOTcxZHdoRmNUeU5CSkRLRm1vREdXcEN2ZzA1WlJpYVpjbDZNSkxfTVp3QVBLdEUtR1ZIc1hTV2FkWHBMbXNUUDQ?oc=5",
+      "title": "Spiritueux : Rémy Cointreau confie sa distribution en France à Pernod Ricard et Dugas - LSA conso",
       "source": "gnews:fr:fr"
     },
     {
@@ -165,8 +165,8 @@
       "source": "gnews:fr:fr"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZktOc3FmRmFpb1J3UzJfZU15eXJCbkVTM1hCU2ZLUkZmT3RLMnhmRjdnYTEtVGV5cXBncFhDd2lBN0F5TVFtYkZ4OVhjN2drb1lhUm93NE4xcF9STVhobTM3amZLSzN3eXVRZmdhcEVZeXZpelE4WGJPb1h1aHZBSy1VUnJ0VVVhSjFtWTNOMnlCbVM2Ull0LXd4QmdORE5RVWp0Z05iNnBsLS0tdmhUMWNPZ0pJVGh4VS1CREZkSWpQZWF1RnRLOTcxZHdoRmNUeU5CSkRLRm1vREdXcEN2ZzA1WlJpYVpjbDZNSkxfTVp3QVBLdEUtR1ZIc1hTV2FkWHBMbXNUUDQ?oc=5",
-      "title": "Spiritueux : Rémy Cointreau confie sa distribution en France à Pernod Ricard et Dugas - LSA conso",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUkJwc1JLLUs2MGZzVkZkbzlwUmdKVnZFaU5YaERTMnpneFhwUUFja0Myd2trTm84dmlpNTlXUVBROWw1aXU2cDFIb1ZKTENSS25pc3hmTkZwS1Bwemp4TkpRamFSWHVUUGhQMjcwQmh1MHFCV2dGU2dtTzFIZXpVTlV0NVlZdFZhSTNQNW9B?oc=5",
+      "title": "Pernod Ricard prend 0,08% - Boursier.com",
       "source": "gnews:fr:fr"
     },
     {
@@ -175,38 +175,38 @@
       "source": "gnews:fr:fr"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRUhza2lXMVVmSkhGcFJBY2xyM1JLckd5dVZ6RWJaaTdfZW8tX3pvVXROd1ZtSG1CZzBtcDN3TmxBM2M0SVM4Z1pNY1BhZWYyVjBhVTg4TFRvWGI0Mm94R2x1a2NHQTQxeHZsV3BiZ290dXB1cTJRM2xJZE9kYm5LYWF4Y0F5cWVpcmhaMENfTDN2LUhWUG82eUlMVk9DQlFyQzBHLVhUbDU1ZkU0eGlUaDhmeEVjNWNSWXpEOE9lemFmZXM0djNWUi1RVk5DMUREWmdiYXk3bXUyS0J2RkMyODFkSWRrdkE3Vk52c0c5bXlWaG10UTR4X3ZMVk5GX0RMVDB0UnM0UFFhSmJxZ2MtWHNiRU1xSEI1dWc?oc=5",
+      "title": "Pernod Ricard prépare l'introduction en Bourse de sa filiale indienne - Bourse Direct",
+      "source": "gnews:fr:fr"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFdWRXI1TXRCNlVaN3dwcnR4X2RudjMtbnlDdGNfT1d5ZUdKSHRvandvOGdUOGVoRXpDR1NLT29PS0Y3UHZJc215aGl1UHZDZG1sUnY0QkR2N0U3VEJJT2tvQ1ZiSGV2NjlzampJY3hhVHZHLVUtbE5Hcnhtak92MGlPMUZpZnlta1c3ejdlUm04c05yalliV3RKZTFGZE4tOTRrMmVJVFZLS1FZYW04QjNTVkhNeWdkOEdOR2RTRkFrQlZJdkFRRzl3?oc=5",
+      "title": "Pernod Ricard prépare l'introduction en Bourse de sa filiale indienne - Zonebourse",
+      "source": "gnews:fr:fr"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oQ2FoQlRITFRINldMai1lRFRzd21MV19UOExfT0ljRGNuTXN5X051X0hSV1l0UVVsOEZXZFM3emF6Wm1BSWNmZVBNOHdhb1Q2WlN6TzhuVGV0TFZ0czg3N3ZrM2EzaW16a2dqOHJpaw?oc=5",
       "title": "Pernod Ricard mise sur l’Inde - L'Essentiel de l'Éco",
       "source": "gnews:fr:fr"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWNvak9ibU5sc1RBYjNhNGRIWkt6MUc3ZzI3VzFvTzVWMWVtSG1hSFBadkVuMHY2Szg2Ql80UkRtOFFELThZd2JKRWlobWp0cGVUeUo3QWlyZDdsMmtvbm4xckVMaGRZYk10WjdQRnFMblU2d21Wd1Nqa3J6NWEyX2J0cDhURFI3WVNyaFpVblNRdkpzb0Fva1dKbnkxdldXYUY0LWRjOHNwbXNlNS0tZndJNFdVM1NlODN6RjAyNGRtcF85TzMw?oc=5",
-      "title": "Pernod Ricard poursuit son recentrage avec une cession en Argentine - Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbDAxX2pqdjJhUlcwdDlTTEs0bmg5QlkxLTBnWlFqdFAzZUdGTV93UmhTOFpDaGcwNGxTQVlmVWtTZnduVm1GcHNsUDhBcFBtSXBHLU5ZS0lqcHI1VmdaU2hMU1Rha1ltZDVsbUVJbUZZVjBwSnAwYUpuU1FBcGtPT1pPSDlKbVhLVk0xdW5SN3FoTlM1Z0E?oc=5",
+      "title": "Pernod Ricard : Résultat de l’option pour le paiement du solde du dividende 2025/26 en actions - Yahoo Finance France",
       "source": "gnews:fr:fr"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZDR0SjZ2TERTY1FmaEhuY25Nc0pYTXQ3SFotXy1UZU9KN2RBUHhBQ0dCNE5URWRPZnY2dkNaV2F3ZXY0WlR5ZkxwZndYRDBDNjluOVNPa1g1ZnRjT0pKNllyMnZSWUFSX0V6NG40V0NZZXE3TGlqNzJqaENmU2FxdkViU0QtTmVGLXVnUmZpanF1eS1nd1Q0ckhQaGVhRDlWM29RTjRfc3llcFR1aFZTZG1TeG9OcTdteGY0U2NPNjUwd2EwTm1Ya01IUmp6NkNZTUxDX1BfMVdUdXFqZjZpTWlHVQ?oc=5",
-      "title": "Pernod Ricard : «un décollage en Bourse, sinon rien ?» L’analyse technique et financière du Loup de Zurich - Capital.fr",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1dBeGxvTHJZcC1wSEZyRnlSNkV0Ujl4Y1BtbDhpM3ZyakxRbXdNMUJpWTBaU0xZOFNKMmozd0FybUtod0s0LVJpZ2RnQk56ZEYxLXpYUVc5cVh3VUFTQ3hxQnJrekMwOUpRRC1JclZTcXk3MlJtVFA0NU5TMmJrbFYwaEQtYmJfeEpkRWxieGNiQ1k2UUxtbEQwWjhYYXJEeFAxUWE4R0Y?oc=5",
+      "title": "Pernod Ricard prépare son entrée en Bourse en Inde - Luxury Tribune",
       "source": "gnews:fr:fr"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONjdaUG91YWY4YmhDdWdBYi1vdHkzdlFJLUlScUtGTVhudjBDVVZtTFJsUUtrZkZQZ1R2aEFDYkk3TzBwdUxPbHRLS1RUU0NNUW5WZDc0YXJ1WkZ1aDdjcWlPeS0ya0duTG9WQ0o2Rzl1Y0R3T1g5SmFLb0ZJYWVseDV2MTFQT3ZMVHFIMGticFY3eWtISU14MEdtRnZsWDhBb2FYd3VFNkMtS214OTM4?oc=5",
-      "title": "Pernod Ricard revoit les règles de visibilité de ses marques à l’heure de l’IA - La Revue du Digital",
-      "source": "gnews:fr:fr"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPd2drN2xqbVk5RzJGdG5kQkhqS3Y2TmdHaEtscldLNWdwaTU4TF9teVZWY013TThKdWhSNWxaeXpKQmxDMWZONlgycEh2MlU3bThHMEZwN0N0NjNvUDhWWFpvZDM4cDlrSmlFT3hSUVJKUjNNd2UzV3doc0dMX21IcUFiYTIxYWJIdlZiSXZXRlRnTnZjUUtLUkt6VHQzblkybmNMclJmSFRocTZWbXNJUktTYV9FZjBEZ3lXNkh1RUVYLUNfSEMwdzJmZVI5SFZRaXFfWFhxX2ZqdEp3Smh5Q25XMzNSY1pKQ3JFVm1YeXlkV2Y1Q1ZLRTJTOXpjWHFPdEFvU2xlQmQzWXRLYW5n?oc=5",
-      "title": "Pernod Ricard prépare la cotation de sa filiale en Inde, une opération qui pourrait atteindre 1 milliard de dollars - Le Revenu",
-      "source": "gnews:fr:fr"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0labzBKVVRrRDlfSFN4aEh2VUtUY3ZDOUN6YklxWmpENFFrNEFVSjRENzRRaWsxU1NQcXRQZWpwblVnOGJXQTlYYVJJMnFsQ1pSSWJEa3NUWEdZZE9KYjNhVmlxRHNtXzRScDJGbWIzR2Q3WlB4SFlKbkVONkVFaTNCdjRUQWxvTEV4QzZnWEVEb2k3MEVUUzVhMm5vTV9KajlUd1BLRjExVXBncVliajdlampmNnVrbjQ3M0xFT3Z6Qk5ZTHJ3RkdUaw?oc=5",
-      "title": "Pernod Ricard prosegue il suo riposizionamento con una cessione in Argentina - MarketScreener Italia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1ZBWEJSa05qSGVraTA2dVYxTnBldFF6alQwNHIySDBTV29ZV01yZGlHV1JyM3JHTWlrZTJnX3NiZVN1bkwwcmtwTjQ0MGx1M3VXQ2hIWGRKLWFPOWVGSzFZRmhfZFEya0pqZWpWNGNBXzZPcU41Zjg1MlJjWlpfQVRKTzRxdzhZUlNuM1dJMDc0MXdPeGJBTDJIbEFiazhQNXVVc0hVTlVTdGozUy1LaE0zNk1HUWpkblh2NlR3?oc=5",
+      "title": "Pernod Ricard prepara la quotazione in Borsa della filiale indiana - MarketScreener Italia",
       "source": "gnews:it:it"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONk50bjBHYUhFYTFwV3REUjBvcFozQXJCTWxXQ3NVVDAzc3E0MnlPR2xxUUZOdkNKc0I3NUtEckU3QjE0ajVfaE9TSEZfXzFLLVdMb1QxMzhYclkxM1Fsa21fMW56eVJIc2NFTFc0UlQ4V1dkNmRoNFhCYjRUb1BOdl9nSmtnN2VMemlqakhWNDBmcmVWN3hPRXRzb2x1SW5meDlnc3RWbkQ5dldVZkxNdjA1d3dqSWozaHpyZGV1TjM0RUZCZEs3WXkxWmt2LWdUN1pPSVJmNE1ZYTQ?oc=5",
-      "title": "Pernod Ricard India prevede di depositare a dicembre i documenti per un'IPO da 1 Mrd USD - MarketScreener Italia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTFJzTEE3Y2JEQUJ2WGpuR3JsT185R0N0ZHdHZVhlbXVSR2VRUWJDWUttLU5XTTdDNTgxMHk1dll1aWVUWUFSdXhzOV9RYXplTkZtWmhqMy01SEtveDE3cFRMLTFENWd0T05wenh6bGx6aTR6QU9RZVlLWHJ6aUlPTjJLQ1M0X2kyZHV5bVpMQldQSEV0M2RESzdpTlBLdHp5cWtZaG5qRVRucl9DYjM5OWZ6dWxWaEg2dTVoYXR0ZWVJd0N5YWZyMQ?oc=5",
+      "title": "Pernod Ricard emette 6,13 milioni di azioni per il pagamento del dividendo - MarketScreener Italia",
       "source": "gnews:it:it"
     },
     {
@@ -220,8 +220,8 @@
       "source": "gnews:it:it"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDhETjdVY2FmVmNxOEh2R3Z5WXRkUmNMQXQ2M2k5Y2NMcjJZRUZWTzZVUDNxTDlBakxjN201ZnRTZkFTbnREbVZ2VU5TVUZ2UE43QlNsbDYtQk5Kekk5M1NrSG1YNGRUN3ZuR0VtZ2RqdkNfNzJFUm8tOV81QTJEWkpOOWpYSGQ0ZkZvMDVQMEZNalVkbmEwajl0b2phd9IBowFBVV95cUxNeUJ1ZUdUX21IMllMWnBjQkxPbnAxM09MWGpWUjNBbV81OVNNWFdBdWVfenIzR2VySDhoOHlTd2JEb085YXR1UXdJbkZ3d2FrMklNV1FZb0ZPOWhnMlpIdDNkc0RlVUt3TFhGNWthNVhQbGFsTVRTMHdkRTBzNUFEbWUxZ3BuZmtZSG1RbDZNUklFWS15OVZhZnFlVVBnbU5LVEo4?oc=5",
-      "title": "Scotch in trappola doganale tra Londra e Nuova Delhi - Italia Report USA",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0labzBKVVRrRDlfSFN4aEh2VUtUY3ZDOUN6YklxWmpENFFrNEFVSjRENzRRaWsxU1NQcXRQZWpwblVnOGJXQTlYYVJJMnFsQ1pSSWJEa3NUWEdZZE9KYjNhVmlxRHNtXzRScDJGbWIzR2Q3WlB4SFlKbkVONkVFaTNCdjRUQWxvTEV4QzZnWEVEb2k3MEVUUzVhMm5vTV9KajlUd1BLRjExVXBncVliajdlampmNnVrbjQ3M0xFT3Z6Qk5ZTHJ3RkdUaw?oc=5",
+      "title": "Pernod Ricard prosegue il suo riposizionamento con una cessione in Argentina - MarketScreener Italia",
       "source": "gnews:it:it"
     },
     {
@@ -230,23 +230,18 @@
       "source": "gnews:it:it"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLXNfUnJfR2dSYzltQmxuMFJra3c3Yi1yUmtqcVU2Y2RieEVaNW1HN3AwYUdxMjgydTY4S01rNzhwczA3OVNOdEg3dG9FX05QcVJfc0JFcU9zdnBrRDZEdXBZaFNWSG56NnUxajFlYkZOOUowcUE4Yi1URlYzZnJhOVJYUlFSM1pEanhrLTNzdVZHUkZuV3lSMlJWLWdLV2Q4a0tNNEpVejd6UXZZT3R2N2tkcjQ4cTdncHpnZl9kbEpoUnc1VEdROVFhemdXaXZwcm5Edy1xem5tZEplWVBmNHV0cVoxT2h6YjhNa1dwVE5YdUZXbklfLVNn?oc=5",
-      "title": "Pernod Ricard's Indian Unit Gears Up for December Filing of Draft IPO Documents - MarketScreener Italia",
-      "source": "gnews:it:it"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVBjd3JFbUM0alVzRmlHcHAtcVlOcHlEaXpXMjRLalctdFJPdng4RnB5RkRzZzdLeDNOSHp4OHlxNTNrM244UzF1Q180cUtxUlhfWUxNUkhRajJvN0FrQ0NkRzdmRldFcVBTWVdQLW14VGpGZGlxalB4eGw0RDV4amdkTnJ5OG4weGVLdFY3OU1oMHZoQUlYSGR4R2k?oc=5",
       "title": "Parigi: giornata depressa per Carrefour - Teleborsa",
       "source": "gnews:it:it"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcHU2ZVd0anJrOHFWQml6aFBKNWdjYXhpUUJYM1l0Y3NLTzN6bmNraVlpcDdhTk8yNHR1bmhMSWU1dUIyNW5lU1JjTU52NVZzR0ZPakd4SjBNUklZVl9HQWk1aDNGeDd2cXdGWkJzOC11d0I0b0lkUGRLelo5QWloWUJoUVBxMi1QSmUyMi1la2pBanJMUXFsaDdENmNoZjhNYnpzRGVfdWRxaFFNZm5nclNOel9WRUROa1d5aTV3SmxCZG1DZHZjNUthQzcwMGNuS3pVS0s5OWlQR1dfMjAxU2VIdzZJbEF5WG5J?oc=5",
-      "title": "L'India allenta le condizioni finanziarie per lo sdoganamento delle importazioni di Scotch sfuso nella disputa commerciale con il Regno Unito - MarketScreener Italia",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONk50bjBHYUhFYTFwV3REUjBvcFozQXJCTWxXQ3NVVDAzc3E0MnlPR2xxUUZOdkNKc0I3NUtEckU3QjE0ajVfaE9TSEZfXzFLLVdMb1QxMzhYclkxM1Fsa21fMW56eVJIc2NFTFc0UlQ4V1dkNmRoNFhCYjRUb1BOdl9nSmtnN2VMemlqakhWNDBmcmVWN3hPRXRzb2x1SW5meDlnc3RWbkQ5dldVZkxNdjA1d3dqSWozaHpyZGV1TjM0RUZCZEs3WXkxWmt2LWdUN1pPSVJmNE1ZYTQ?oc=5",
+      "title": "Pernod Ricard India prevede di depositare a dicembre i documenti per un'IPO da 1 Mrd USD - MarketScreener Italia",
       "source": "gnews:it:it"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVkt1TzQ5dUd2Y2EzOUZPTlN6bzBDNmhDLTZndDdoRmk0YmVNQjAyTFpPQ0dOenFQZXFVY2t2eUZMQ0ttcjRZTkpNSG9uNGpzaHl4ODdRX0FzeXRVZGxHLWtjS2liMjVYcHprRmtDMUQxelp3UDhKN0xzeTdsS0w0azhMSHRLLVJoVVhPdThEWk11NF9PN2Q2RkNqNHBYYXhVOF9FZWRZNDNOLThlRUJzRUpYNkZhMXc2ejFPLXJOZGVZa1pQbnRBQVBUekpIMjl3ZUplaTJTMzk5blM0SnZMZ0I3RFkzeVowaGFj?oc=5",
-      "title": "L'Unione europea affronta in modo proattivo la disputa sui dazi sullo Scotch nei negoziati commerciali con l'India - MarketScreener Italia",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLXNfUnJfR2dSYzltQmxuMFJra3c3Yi1yUmtqcVU2Y2RieEVaNW1HN3AwYUdxMjgydTY4S01rNzhwczA3OVNOdEg3dG9FX05QcVJfc0JFcU9zdnBrRDZEdXBZaFNWSG56NnUxajFlYkZOOUowcUE4Yi1URlYzZnJhOVJYUlFSM1pEanhrLTNzdVZHUkZuV3lSMlJWLWdLV2Q4a0tNNEpVejd6UXZZT3R2N2tkcjQ4cTdncHpnZl9kbEpoUnc1VEdROVFhemdXaXZwcm5Edy1xem5tZEplWVBmNHV0cVoxT2h6YjhNa1dwVE5YdUZXbklfLVNn?oc=5",
+      "title": "Pernod Ricard's Indian Unit Gears Up for December Filing of Draft IPO Documents - MarketScreener Italia",
       "source": "gnews:it:it"
     },
     {
@@ -265,18 +260,13 @@
       "source": "gnews:es:es"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1RSYlY1TTNUN0U2NXo4dEtwLTFZNWpFbkJmX1E1WjlfZHdKQUVsWW9vLUtqMkU3MlB2LWxtWGQ5RFJPR3RlTG9OalVKNGxhMHRZQ3pjTmlzVEVzWE4ydWpQMmxhN1VBaVlPR0NCSWlsSF9teGtZZy1ZcWZoUGdLMFY0WjhwVlZlWVJEUHNuYkVocnE3Wlpka1BNTGhJa0c5bXVQTDFMcFlxakc4WFQ0ai1WUW42SUhueEwxcU01Ukx0bUhv0gHKAUFVX3lxTE5Id0hBTWRDZGloUVl4WWFjbUNKSWxFcU5UZGFGRjRFcFlwQkN1azMxZFJXVzNlNjFNOExScDNnQWF0U0o3ZkVMektuUDU1MEEyRTl4RjlXYTZrYVRGdzhqTGYzSFdTMEl4Rk45WThiaGY5Y09HeXQ1enV2M2Y1eVphOTJkbUZ5cEtoNENYUGhkTjdHeEtDZ0U5Yi1Xejl4d3JaYVUxdHZkNjZweGRxVFJrbWJYMWt3bEx2aU9JTVdkOWdldTNtZnJuREE?oc=5",
-      "title": "Pernod Ricard presenta a su nuevo embajador de Chivas Brothers en el país - Diario Libre",
-      "source": "gnews:es:es"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3YyVWY4R3JjOFZWV0xxNVNBWGhtc09TU3huTnp1WkJLaFV4elRVZkRUcXZhQTFjbWd0a3doTmZ5ek1YOTloczNhcHVXaE5Ib3NHM1BSY0gzWjl5T1Jnb2VaN0NhX2UwMVVyUmsxMjZNV3o0WmRDbVNnanBlUjV3alpXT0RQN3dzSUdnM0VGdVcyNVZ3V2VEZVlnczB3dEwyTGw2dWhJSERGem0xd1Q0dzZ2Y0o5NFEtaUZCQkxwSnkxN1VVQVV5cS1lRGVrU0E?oc=5",
       "title": "Pernod Ricard continúa su reorientación estratégica con una venta en Argentina - MarketScreener España",
       "source": "gnews:es:es"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91YWp0MXJrdnZDS0FPVS0wU0hON1l0cksxTkg3bGMwamQ5VkRmN1poLTl4NjF6aERrei01SDNKRHhFdDgyQVBfWlZ2TUxBUQ?oc=5",
-      "title": "Etiqueta: Pernod Ricard - 617 News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1RSYlY1TTNUN0U2NXo4dEtwLTFZNWpFbkJmX1E1WjlfZHdKQUVsWW9vLUtqMkU3MlB2LWxtWGQ5RFJPR3RlTG9OalVKNGxhMHRZQ3pjTmlzVEVzWE4ydWpQMmxhN1VBaVlPR0NCSWlsSF9teGtZZy1ZcWZoUGdLMFY0WjhwVlZlWVJEUHNuYkVocnE3Wlpka1BNTGhJa0c5bXVQTDFMcFlxakc4WFQ0ai1WUW42SUhueEwxcU01Ukx0bUhv0gHKAUFVX3lxTE5Id0hBTWRDZGloUVl4WWFjbUNKSWxFcU5UZGFGRjRFcFlwQkN1azMxZFJXVzNlNjFNOExScDNnQWF0U0o3ZkVMektuUDU1MEEyRTl4RjlXYTZrYVRGdzhqTGYzSFdTMEl4Rk45WThiaGY5Y09HeXQ1enV2M2Y1eVphOTJkbUZ5cEtoNENYUGhkTjdHeEtDZ0U5Yi1Xejl4d3JaYVUxdHZkNjZweGRxVFJrbWJYMWt3bEx2aU9JTVdkOWdldTNtZnJuREE?oc=5",
+      "title": "Pernod Ricard presenta a su nuevo embajador de Chivas Brothers en el país - Diario Libre",
       "source": "gnews:es:es"
     },
     {
@@ -290,18 +280,38 @@
       "source": "gnews:es:es"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLWJOQVVFcjJVSDU3bU5FWHFBVkJhZUhyUU1HM2R4MVNPUk9Kb3g2QnBXZkkwNGRQeERrR2kzN3ZwNXN5bTYxeGl6bXFRbVhKZFN2alRwZ3dDcG54X04zZFdYMXA5Y08xeHhKZlJUaDluLTdHWTV3dm85RTkwd0ZQZ1MtUVJfTDhBTkFFb0M1cnJNQVlzSnlJN1pWMEtGbjVhOV9SRXJhM2FhTHF1SkxveFdxaWFFM0JueUZ3a2hHOWwtYktEZ0Nj?oc=5",
+      "title": "Pernod Ricard emite 6,13 millones de acciones para el pago del dividendo - MarketScreener España",
+      "source": "gnews:es:es"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaVdOcmxuNmdleGllcTU1X0ZMRVRheFJjZURfRTJkZXNDZmtvTm1KTWRtWXY5aXJ6SFd0cWtES2tSekxaRG54VDNEWnNTQ3VqdDctSlJSLW8xNmU1bjN3Z1U4OEI5WGhYMExnNGpFVVVUZEc0ejA5VkhxOUxQbUhJMEU5QnhZbnJ3d1FJN3NMMVVZYmNwWDdsTGhCSWIxR3NTejFJRnM5aUFNQ016S2xwVUdDUjRKQdIBuwFBVV95cUxOeTNCdkhlUWtMNGpmdVNCcTBScUo5dE10cVlCc1A5QnhkVzdmMmR0Tm1KbFFQMFBuQWxjLXdicmVvWDFsUldCR29McTEyQXNPVUVyazl0NGF5dExtSVh1ZXNDX0w4MDhHaE9YQ0NYV282VHJfcjFNX3hTREw2U0VNUVhmWXlJQS1EUFNRRWF1X0pIZDhDdUZLQTdWN0EtR2dPVkNqTG9RSnV6RlRsSzVDU1VDUUFqUDU3a0x3?oc=5",
       "title": "Molinos compra Mumm y redobla su apuesta por el negocio de los espumosos en Argentina - Forbes Argentina",
       "source": "gnews:es:es"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZ055TFJ3ckt3ek5WNkRaMnJ1NVIzVWd1ckdENG9TNlpMNTFEb1BlWXFLcGNYNHBfTjNiUC1GaFNyMHBub0UwcGFWcXREV2oxODNYXzk4LWpSQldkbFRRcXVMOVZDOTJFNWRrUzNXUkk1OHR0QzllcTh1SDdJby1iQnJSWkw5OFNvVnp2RXg2dVl4RmtmWGl1bVZiSU9UU0UyNHg3Ml9EWmQ0TlBud2VReWxVaVVVVzlMQUdVV0wxd01pb1h1M3FxU21nanAxaHRNblNBZWo3cjJ3a3M3M1BzQWoxUWY3bFFtcWVMSTBVNjdxMUFwN1h3R2Jmajg?oc=5",
-      "title": "ABSOLUT PRESENTA SU EDICIÓN ESPECIAL, ABSOLUT KAWS: UNA CELEBRACIÓN DEL ARTE Y LA CULTURA CONTEMPORÁNEA - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUVA5OVBHQ19NNjRyMWlXWmxvMFdtbC1PVEFWemxyQnZpeVFKelhYRTJWSnlsaVVMLTJ3TzBNQUpnNkd2QkxibkJNQUgzQUdoUmZYWU1EYzgzcnlnNHk2dWVpRndMNnY0bjR0WlhmWTRPVDl4X3lPdHlSYm9Zb0piNnkwUlZIbDJCcEdVVXl2QU81c25vZmR2OGtkUEhpMnZWUkQxSm5MSmZZelJJckQzYnZUN3pLY2pJd0s5T3ptd2c?oc=5",
+      "title": "Molinos cierra la sexta compra del año: suma la marca de espumantes Mumm y una bodega en Mendoza - Clarin.com",
       "source": "gnews:es:es"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNkoxUGJ3VkNzWGFfbTk0X2paQWFhNHFnQnh2Mi1aMlQzU2gyc1pJRU5BRDNuSHRLdC1HcWtXVENVNUgxUFJxTU5YN3Q4ZTlZcGdGUlVDWHFYb0JMay1JMWdMUm10OHFuTmsydzdkZWptMkt2QWRhYXJNdFluaDY4UTVENVN3d1R1STJQSHRrSkJMSFpDbHphc190NnlFZEItMlFqTVJabl9qRW1nVnMxSUFQa3gzTlpLdGNiRlVMbHRVWWVE?oc=5",
       "title": "Pernod Ricard bereidt beursgang van Indiase dochteronderneming voor - MarketScreener Nederland",
+      "source": "gnews:nl:nl"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFc4QmhvSS13VFgxVGZNQlMybjY3Q0hGV0V5RkJpR3lXRWRiQVMwUVdhME5URWhXUkdHRFJPSnhjM21mMThDQVk1MlREMFpwUEoxUWt2Y2RqemMtTGIyRXY0ai00cGRPUWNTMXM2aldhNmpuX3Jpb2ZVLWtDeS1YNUlCSDFYTjNfV0Z2WkRPNW5ReHNiTmx6Yi1kRi1KLWNUYlkzdVZwRHhOcW1PbnFvOGtJVGVGTlVhTDNvc1lXeVBvOUNm?oc=5",
+      "title": "Pernod Ricard geeft 6,13 miljoen aandelen uit als dividenduitkering - MarketScreener Nederland",
+      "source": "gnews:nl:nl"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU18zUXd4MnJPQUtReUZhdFBuamU5aXlZODhFTmFIa2E5ZTh1YXRCUHc2eGhwdVA4Xy1PSUR6UXgtRjNkTnVWeGw2OTcxdFdMdE5qYUlxMThtcWZPTF81bUJxTWVfclhwZWtwSjBNTTZHeVdmTXpROHc3SG9sZGJOd1NtZ0RBdHVHVGY5V0w2YUxzMHd5NkE?oc=5",
+      "title": "Italiaanse spritz, maar dan alcoholvrij: La dolce vita 0.0 - Misset Horeca",
+      "source": "gnews:nl:nl"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPalRFbllraDNVcF9manpTWFRmdGJWclZ4dnoxT1hHZFhmNlk0dDJWbFZMV2FySmdBYmszRl9iQ1c2NTVvektMaGpWWVRPVGlELUo5UC1aUm9SOERqSVVVdl9OWnVHdTQzR29qeFFXZDFkU1BqaXhURUxrMktxQ0p1cEhOYTBMV2RDM0FUSC1mZllXeS10dHB2UzRQX1hFNW5EWGplVUlZTkc3S2sx?oc=5",
+      "title": "Met deze kooptips komen drie populaire AI-chatbots voor 2027 - Headliner.nl",
       "source": "gnews:nl:nl"
     },
     {
@@ -320,11 +330,6 @@
       "source": "gnews:nl:nl"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY3hCaUdad1pXSjdXLVZPNFZoRk1GRUNtYUJCSFNuR0V2Ty1tOHJJa2pEX1ctZkFjbkhfTVZfb2dBc2dTVkl0Nk0tMmR5T1owMldzRlhqQ3otdVphQ29HLVptMFA0UUNZSzdYS1JyVERfUU5lcUZUXzV4NjhCZ20zVFU3NjdJSFlNeEJKY1hUeXoxMWE2WlJKS3dJT0VmXzdmTGRlbklUenhqUGlvNl9CaFg1SlNWZ2hOM1JBbm5GVm9RX1JZUDRycDVRRmRUWFZ1WHRfSl9NckItR1NvdU5fMUd6eXdrbUxqajhDNnRycHdmdw?oc=5",
-      "title": "Clair Obscur: Expedition 33 ger sin sista konsert på Stade de France - Sortir à Paris",
-      "source": "gnews:se:sv"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUEtvZ1ZmMjVyNmpsVm5lRzZXblVyZi1JdGl1RDN4czB3SVZHck5oY1FQQlZjU0xodWFaaUp5UHBHd2FERTJnTnVzOFpCbUtIQjZYNk1PYjh5QnhKdlVZUnl3eG9wWDNMUXRjU1hVVlFNZW1Ndl9MazZ4U1R5Smt5Ul9WQkI2dWViNG5rd29KekJuVlFjRmpLRFV5M3B6dl9JRGZwTGplSmYyakN1VTktU2Zn?oc=5",
       "title": "Hennessy Village – nytt franskt arkitekturprojekt mitt bland vinodlingar - BYGGnyheter.se",
       "source": "gnews:se:sv"
@@ -335,28 +340,23 @@
       "source": "gnews:se:sv"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVl9yRy1iaFNLanpjOTZ4RUhPcHlnTGlSOXJlTjA4MlJ3czhDc0xfNmIySExiSmhoUkZ5aDAwREh3VTFTLURTaTV5LU5lVEpMckhIWnFJMEQ2V0RBakF6anNIaGFEZmx1bEFSbDVnQkRtZm1PeVl5ZjE0dC03NUZzajkxd3Y5M3R0d0YwVkZuUVU3LXNRempWR1hobXhUVDdoM1FaTnM3OTA1cVJfU1o1Q0FyRU82RWd1RzJHQVoxZkNkQWVuMFdfR3IzVXl5UnJaTDVaMmp0aC0?oc=5",
-      "title": "Helgen 18–20 december 2026: evenemang i Paris och Île-de-France - Sortir à Paris",
-      "source": "gnews:se:sv"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUVRVeDZnR2FNNGRJQVo3YkJXenAwc0lqSWZTS1VIOGRKbnVNVXNEVlIyQ1ByZmowUXlfWWRjMWdHWnptaXJsaGVLWE9sMWozRVJSTHg1Q21wYzkweUE2ZGtlZlM2Rk9WWkQ5NVdoX29Gd1ZDeU5jOWhuRnlGbG9jajNuU1NUZ01BdzBfeWFBdVo5Z2RuSnowUjQtS0oyN1JuNkdNREI4QQ?oc=5",
       "title": "Indien släppte 1 miljon liter whisky som beslagtagits på grund av en skattetvist med Storbritannien. - Vietnam.vn",
       "source": "gnews:se:sv"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmp4eVNoblRUbzI2cXd4VGxwS3lKTnEzX1VuYnhHLVBHMFV2TXNtd1Z1Ym1SNlBvMHZ6Y1oyS3ZvNXVNLWtLQmJvQjN3QWtvSFRGRG1OLTBBcEZKU2k5TG5xVjlRSWJ5ZkdkZjhLcXZJOVVpWXRzcnNMbEtzQzlYWVpsWkd5WkY5V1pGXw?oc=5",
-      "title": "88. Bachusik w Zielonej Górze. Toastus zasiadł na wyjątkowym tronie (ZDJĘCIA) - NewsLubuski.pl",
-      "source": "gnews:pl:pl"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWwtQXlFYjU2NlpUVE5pNElteGszMVN6cDUxbkFBMUlqdWZxUzh4RURCUFBuckctUm1pZE5Rd1Z6LU10dXB3blUxS0RrSHEyLXpuMnVHYnAtbWxucnVlaTdQbWlwY0hYVEdObG1oTlFoajJJclpVWFF2a1pscllLYVV5bFVNTTZjUmg1VGw3d3RUa2tDU1pvUVNB?oc=5",
-      "title": "Twórca Dino nie kupi Starki. Przetarg na producenta „polskiej whisky” do powtórki - XYZ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEJVZXZmX2preXB1VU1DcmpYWmVwWGIxbFBMdEFsclYtYk9nc09BZ01SOWJfcFhrQndBZkRsMkNKcE9OSTlQeW1vYks4S2tfMVduRGNUZEZGR2JFMER2UkFfclNQNEJ5OGcwaWVyVDZKT1MwZTdvb3pMMGxiY1Vyd2t3d2VQdUlxZlF1Wi0ydlZ2QUlWeVV1NENuMlIyZzFBMEVFeUc1OA?oc=5",
+      "title": "Europejski rynek akcji pod wpływem obaw dotyczących OpenAI. Czeka na dane w USA - pb.pl",
       "source": "gnews:pl:pl"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNc19XTXlrYThoRi1HWEFpcTdhOUhBUmVveXk4Xzk4VnBZRXRFdXp0QTY4UnVkQ3BIWmNjZ2ppQmdzbTBhZy1TVU52WlZmX3J5SFRPRjNyaGJZQ1NON3ZhWmpOOE9ub0E1cXNOajhMSEt0Z0dudjRDZHJTYl91R2txRk1RYVNSTlJyWVpFcVBXLVhRNHNjMlJfamJ6NVFEal9QcF9JVlBUa1BPcVRGSy03TWFOUUZMSXZhcVFwSmZzS3E5bnVVNm1XUFlEcXpmdGdZaFhjZGVQVGVmTEl1dDdDTll6a0lOa3c4WjBRSg?oc=5",
       "title": "Woda z preśnią - GK24",
+      "source": "gnews:pl:pl"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmp4eVNoblRUbzI2cXd4VGxwS3lKTnEzX1VuYnhHLVBHMFV2TXNtd1Z1Ym1SNlBvMHZ6Y1oyS3ZvNXVNLWtLQmJvQjN3QWtvSFRGRG1OLTBBcEZKU2k5TG5xVjlRSWJ5ZkdkZjhLcXZJOVVpWXRzcnNMbEtzQzlYWVpsWkd5WkY5V1pGXw?oc=5",
+      "title": "88. Bachusik w Zielonej Górze. Toastus zasiadł na wyjątkowym tronie (ZDJĘCIA) - NewsLubuski.pl",
       "source": "gnews:pl:pl"
     },
     {
@@ -400,18 +400,28 @@
       "source": "gnews:ie:en-IE"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Zk1NZkkzSnVwZEkyNmVyUEJzaWdNbzg4ckJOS19PSThwSjdBZGxBUEh5TVlQdHlrZHBKS05oaEtqS1Jmc3ZuTmFKWDhmZFFuRnJj?oc=5",
+      "title": "Pernod Ricard SA (RI.PA) stock price, news, quote and history - Yahoo Finance Australia",
+      "source": "gnews:ie:en-IE"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNbFpCMUdkbTBoZDc4Q0V4MVF4ZHA0YldzLWF1MEZZbklNZEpaV2YxbFdRWmU4UEZyaEo3d2FFblJDbWhvNXVBWHhiLS16U2RONGRyV3YxZTdKbVRQNEY5aWU0dXBuY1RoSl9wSEVFVFJUVnpITTV5Y1JFVnJOTFhyNlFGdlFoMWo4M3JSRnJ3SnhKTndVRGI4cDhaQ1pkNjYzUUExOVNHLVR4NjN5N05hd25uQ0RWZ1RSNkc3c2kwM1kybElYVnI3YTdQOHIxcjZnbFUxUDd0Y3hCWkEwcEh2SldfZHZlSW5TQ0wzeHpsc3l6MEFtOUc1dlg2MTVpNUhzdzdBeHdSMkJQYnpfeDNvTDVoLXlaQnVFajZaT0IzX2RKbzR4UElrVlpMN1ZXeWNtUWR2QVJqSDNzZkhuMkZGbkY2Z0lJTmR2WmxV?oc=5",
+      "title": "Pernod Ricard : Result of the option for payment of the balance of the FY26 dividend in shares - www.marketscreener.com",
+      "source": "gnews:ie:en-IE"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnJDS01TcS1QdEc3dTcxR3MwcE1IY2oxd091cmN1MFl5UWxFS2pZbkQ0QlNaaGVaQ2xuZXZueVhkbHo0dDJublhIa2NpdVJQTGR5Z3ZKNGRVQXdhWEZQZVF3Z2M0WFV6bTRPak5Nckxud2xNdkNHZE1uSlJwUWxkc1A3c01VcExocDJ3UnFuMEhkcjVkbS1ZYng3dWE3ZGhjZHhQT3h5QmNTc3dfaGJ4SEpWZkZqR2xHZGgzZHJlejVSM1V4RllJLXF6RXg3WkFJUEplS2V3?oc=5",
       "title": "Pernod Ricard, king of Provençal cafés and the Tour de France, was weaned on the \"milk of the Val-de-Travers\" - Le Temps",
       "source": "gnews:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVjR5LVZ3SFdMZm9UaTRXRGp4Um5VVGJWcW9hbjZlcE9JLTNwWW9OMlAyTTQ1aERnZG90VkRQMGhNaExoMGc3ZWpmb3U4YUlfZTc5Zk9wek1KdnZjNkd5NWp2ZXVWaURidVkwSHhjMXNGbXdGdjEwOC02ZjdKTlJXVllPY2hBWWZRbmlCUmU3cHhRUld0SmoyR2ZjeFBCMXdMWnFaTWo0MjhSajhEY2Q3TXRDMA?oc=5",
-      "title": "From a Bedroom Still in Marseille to 240 Premium Brands: The Story of Pernod Ricard - MarkHub24",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qaGxOdkNCUTFrOXl3TGtwQkxudWstSW9BVU5HYVZWTUFfNkxpNWVWZjRnbXhPcEp5b0hXY2d2ZjdLTHl4TERNc3FSa1Vwb05aZ3JWQ2s2Ri1obnQ3LU5iR3M2M25oTUM0U3V3SWdWaFcyQm9PTlBJenJBUU9Idw?oc=5",
+      "title": "Pernod Ricard Prepares for a Stock Market Listing in India - Luxury Tribune",
       "source": "gnews:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVlAzclRDcG9ueVlDamRENDhDS2xOSXN5Z1NfaFdFc0xZdVBMd0RLSzRicjdEN21EdmJzZ1V0M3FsVGdadkdjMzd1eVlKbC1USzd6cmVhVFRucTVvNTRYSUxibHhTdkJrM0RvbDEyM3kxbERRVEU1aEhJNXoyVlpkUXRFUlBteG9DYmVaVDRub0dUcWs4ZFYxSGU1M3pLSWQ0c0xJUlFoeWNVSW40d2prSUt3?oc=5",
-      "title": "Pernod Ricard India Plans to File $1 Billion IPO in December - MarketScreener",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVjR5LVZ3SFdMZm9UaTRXRGp4Um5VVGJWcW9hbjZlcE9JLTNwWW9OMlAyTTQ1aERnZG90VkRQMGhNaExoMGc3ZWpmb3U4YUlfZTc5Zk9wek1KdnZjNkd5NWp2ZXVWaURidVkwSHhjMXNGbXdGdjEwOC02ZjdKTlJXVllPY2hBWWZRbmlCUmU3cHhRUld0SmoyR2ZjeFBCMXdMWnFaTWo0MjhSajhEY2Q3TXRDMA?oc=5",
+      "title": "From a Bedroom Still in Marseille to 240 Premium Brands: The Story of Pernod Ricard - MarkHub24",
       "source": "gnews:ie:en-IE"
     },
     {
@@ -425,19 +435,19 @@
       "source": "gnews:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN3FiY0pYSmZ0Nks1ZnBxX2h6TnlmT2MwLVBqdUN6TDVaUDBkaDVyQjZBWGRKcFVPeXpNNDloLVQ5S3dINEJSdGdSSERSVGhPSlo0V3FtdHF5RTJuczFESjloSWw0WXVGUFJSbXdNYTNpUnM2Q3lXY0hvOEsxYWl6RjlhWTFGX2RST1U2eVdQZjJyM3dTMDZha21WUGxTTXlEZnZTY2R3ck5WUzl0YjlWQlBpcm55MDhIVlo3S3diaXd4TTNuOXVyR2FRYktnbmV5a3RfOGNLTQ?oc=5",
-      "title": "A new look for Pernod Ricard’s Royal Salute Treasured Blend at Changi 1st relaunch with Lotte Duty Free - Moodie Davitt Report",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOS1N5U3o4SnotTnpzYVh1Y0V4elRCX1d5UXRaWmxtMWtldkZkMk1NNnliSDViczBkbzhfSGlWYzVFOEtRb1paMmF2d29ySFYyaWhXVXpOU0ZDX0dNVlFNclFsakVOVDM4TThJUXg5TERFV3pTUE81RmViQ1JWa2tMQ2I4akwtTHFRWEVNTmkwajZfZ0lDcFhKUDFvMXdjYzRfSlpLRDR1RGk2NWZyZGVPZTRWTzFKQ2VRMEF6MFFBaHdZT2xyclg0VnZ2cnBpZXdfTjdtRjctdlRhNElYYVc5Y1U5cHpWYklw?oc=5",
+      "title": "Pernod Ricard India Strengthens Board With Leadership From Consumer, Policy And Global Businesses - TradingView",
       "source": "gnews:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGpkU2FTbDJRZHhrQXJuRUxiLVVjWDBCeVl3UUs1X18yUU5rNUV5WWJ1ZjdFTUlkTkFKVGZrUkRhajgyOEZWalRxcnptaHdLeUJEdEtMTGFDU3RYWU9JZk9qUWg3NUROeXU0akVJd0I2MmwyZ3NIUmF0MlVEZ2VVQy00NXNVOE5EOExWYV93cThEVHd2ckozc0hJa2hsTDVKTm01Z255blNMVG50RVRUYm8yb1A4OFNGU2Zkd3NuN0o2OHNUMHRaTmZ5QQ?oc=5",
-      "title": "Pernod Ricard India appoints full-fledged board ahead of its listing plans - TradingView",
-      "source": "gnews:ie:en-IE"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjZ6VWhiZ3RWSEtYMFlKd2xQbVRkcHVlOWtScXFNRi1laVpXajZKS1YxZ0ExT3lVbUFiNmVKSWR0dkQzSTVUWER1XzJXdG12ekdvSV96VXRHdVQ4RDJoWEZ1R3p2ZE5INHFodzZHSGR0TTJuMWthY3loYkx5QTh0aG51UkRpNXJ6aWxDem9IZDE2YjhtUlV2X05GQnduUFVSckJ6OWtrclA5S1RtbEFEZFlSYw?oc=5",
+      "title": "Pernod Ricard India $1 Billion IPO Docs May Be Filed This Month - Bloomberg.com",
+      "source": "gnews:gb:en-GB"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeHpONzlwZlIya0VxV2ktRW81VnA1czc2WUhvaWJfSzE5RXZMdGExU3JMR0d5WC1DRExiR0Z0Y3lOTFNNbTVKRU1iVE9lM29Dc243ZnBURjk1QkdkQmJDNlBjVEx1WG9MTjZPd3hZdEZkOWtMX01SaUVicDJQS0pURjYtVi0wUFJMRHUxRDZNdzdzUnNDYkpBcUV4Q0hra2RkUFNLeE5WbWtqaEFvX0NCUTlyd1NuVE55VFBIS0JwTC02dzZvaEFxWWxYWktXbVBOR0g4cFBPUFN6ZXRwTVZ3VnlEVGhfQ1VNR1Q0SGhrajdURHdIMXJGR1hGUlFyYVAwWVFGOGhjckIyRXfSAZACQVVfeXFMTTdkMkt0QWhCOXFzdU9MZGlvUHozQl9FdWIyRlByQkpLb2Q4VFdVZjZRbm53UVlNODZQZ3oxcTFvemZRU25hMS1iMTM5ZGpIMHJGLXBWTjY4SVppaV9saUZqNmJuTHRBQWFEbVFURHE5YUVTMHJXc3p3dHJsd2ExeGlGSUdaR3lKbGYyaS03MnhISER6ek5FUGV5SGFzZnpERjdiUS10MFU0UVgzYzIzVjR5NUdUZHpGbWNxSUhTZjB1ZGdlcUQ0RGlzLXBCM1ZqNmFlMHNFVFpLU0hRV05peTk0aThfNXByZ3hXUVJ0VW41X0g2VF8zVkRoY2UxVDRsSjVKdEQ5X0hpWUtuSURUUlk?oc=5",
-      "title": "Pernod Ricard challenges India's hefty guarantees on bulk Scotch imports despite UK trade pact - ET Retail",
-      "source": "gnews:ie:en-IE"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVlAzclRDcG9ueVlDamRENDhDS2xOSXN5Z1NfaFdFc0xZdVBMd0RLSzRicjdEN21EdmJzZ1V0M3FsVGdadkdjMzd1eVlKbC1USzd6cmVhVFRucTVvNTRYSUxibHhTdkJrM0RvbDEyM3kxbERRVEU1aEhJNXoyVlpkUXRFUlBteG9DYmVaVDRub0dUcWs4ZFYxSGU1M3pLSWQ0c0xJUlFoeWNVSW40d2prSUt3?oc=5",
+      "title": "Pernod Ricard India Plans to File $1 Billion IPO in December - MarketScreener",
+      "source": "gnews:gb:en-GB"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMUxfQ2t6WEhXZmhEcGRtSGlmWE5MVndNSFJaUWk1ZC1FelAyel9vdF9yRG9jb25Vcm1xT0xrNjNnQUNoYkFtNFMtZ1pHdWlicjZuQnV1RzBubjgxdkNITnBCUEhuWGdEbW1uU2hVNVFtR2ZWVlJZWDBDSThob2JUSk5FQ1FHR0g1T0RUcG9OTEtxS1RUV20wZDZrRk5CY3NjYUhPRml2UVZHcUZ1aTk5bjVHOGFrSWpleERzMndLMlM?oc=5",
@@ -445,14 +455,49 @@
       "source": "gnews:gb:en-GB"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdWVnOXZlZEZIUU1RWWZJR195dEhvVXQzQnFqVWlURmQycDFWWnhuU2c4cVpyclo4Q1JFZkZBYmg5bGo3NzNrVHdQUy05dWU4X3N0XzlPOEtEX08wVkFLMzlGY2lmN3JtT2RUSmFZSFRzUDA4eU52MlE5ZzBCQmRRYmVaX0ZheG9PV25RdEljYjQ4ZHo1QUVDYnpsT2taSGFmMzlkeno1aFdEdGFneWR4RGE3UUQ1NTllclIxMUFPUFRYNk14UzVTaW5VSmVFbzFQVUxsVWtRVkl4d0g1SmY0NV9NMVAyQlpuRWNIdjlPSkhRcWFwdUxqU3JNODY5Y3Jpd3MzX1VnejU0M0thaEZXNVd3?oc=5",
-      "title": "Adelina Din-Țurcanu (Pernod Ricard Romania): This launch is also an opportunity to strengthen Chivas’ relevance in Romania - Business Review",
-      "source": "gnews:gb:en-GB"
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZzJ2Z2YxRVVLQjZCWlVLQXcwVFdOQ2JER3Z6RXJ4UXNjdlZTcFpqcWdXaGYyVGF2ZmF1Wk8wX0YtV1JlSzRXaEo2ZGJwSWhTeTBRcFVJTFBFaTVsNjdzSkVrRWFHaEkzbTVXcXJkX3hDLW9pLTdvUDRVcGFWSkNwWG9saERnWWNLUWRKVEhoWnRCT05ZQWc3blFOeDFjSElPUWFpcHdqUmM0cnlDdURRX1MtZ0lhc3RzR1BUOGREYXZBTnNWTHoySGxhcmJwNlZGNEI2TW84aTJianp5aGtseDUyY2x3UDlyQkE?oc=5",
+      "title": "Pernod Ricard's Indian Unit Gears Up for December Filing of Draft IPO Documents - MarketScreener Deutschland",
+      "source": "gnews-ecom:de:de"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVzJ3b3NnTHljSFFxa19TYmxJdzlmWG1JazlmQUtWOVJId3FMYkVsc3hsZHNTUUZ1bE5ac0RUU1BwVlBRTU9VWjFId0JMVXdrUjlGa0s4SXUxMVQ1cjlyY1FFbU5vVzVaMEQ0M2hXWGh1aXE4UzRXWkp1ZDlvWWhfOGVlZ2d0eUlNZEl2RGd1aU5KV3dxa1h3U3l1YWRCemZDV19BZGR5V0xDTm5tazRBTXJjSTNodkxjLTNfT0J5Q3pIZ0s2MjYtV1p1RmhITU9LdkxxWW05X1MxQlB1TE14SUV3?oc=5",
       "title": "(HBm+) Wie Chatbots Ihr Produkt empfehlen - Manager Magazin",
       "source": "gnews-ecom:de:de"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSk1jbU95RE91WUVxQ1VGdFhSNEdScGgyOC1mWVgtTlBDOTF2VFhGOUxEVlloMWw1ZVVuZVNaZmpkVlIxSGRIaUZyX3o4MldPRnh3dkxvSDBvRk1kcDVqZ29xTV93LVAzZFJ0X3VkOU1fZVNqbXNSbUtnTWcwRVRlTU1NUVoxaVp1aFlHUGNILUpKM3JTbXpCY3NCRWVydXV5MmpoM1Rxa2JvOUtNaVc1eEV2TFk1YnJQODhGQnQ3MXBYaWc?oc=5",
+      "title": "Alkoholische Getränke in Dosen: Premium- und Aromatrends treiben Nachfrage bis 2035 - Nachrichten und Statistiken - IndexBox",
+      "source": "gnews-ecom:de:de"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQjNXbDZHWWNGS0cySGxrbXNvN0t0N1kwWWVyNFFJWnplVUFhY3ZKWXpqUS13NnBleHR5N3RvdTdRNmE4UEdBaG0zZjIwdlZOQnNmREFNeG50U1VtN1VCZ19uLWFrUHFjSXFBS01SWmQtMlJMYV9Hb20wbzlpcUNVUUh3NVplOXFKT1U2Nk5ZTXdtbXRnam00YW5ZbHRGUVhnbzY2OWo4aDF4YkxHMG9DS1JzeXdnMjBwMU9OSVNKSEdUbExWWkVmVFQ5RzhEUFVQaVZVdnVTZXU?oc=5",
+      "title": "Pernod Ricard bereitet Börsengang seiner indischen Tochtergesellschaft vor - MarketScreener Schweiz",
+      "source": "gnews-ecom:de:de"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbnhDbVFfWGU3SnJsbHJoWV9la0FJVGVVNGtNQzJtQS1SRjJuT1IyLTh0Tk1KS1JkMzlHejd1Z0tRNmM3SXdSWEFfdUdTY0V6Mk1lU1VsX2o5cmpXVF9ITFBHVm5WQ1Y3dUlLZFA5ZkllR1hpZ2U5Q09NSXJoVElScnVfYVFLN2FWaTVxaEdZa3JUX0daZHA0bDdTak9YU1ZlNGJ4WW9OenJwamw3N2p4RjdKNnlmZUlBTXBsMU9jcVpjeWF6VVJYLVl0aThQcWEzR0xDVW9PMVJDWVh4eGc3VUowdThwOWNiLVF5NC1LMU5ONWs?oc=5",
+      "title": "Pernod Ricard India plant, im Dezember einen Börsengang im Volumen von 1.000 Mrd. USD anzumelden - MarketScreener Schweiz",
+      "source": "gnews-ecom:de:de"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOY25uR3ZRQW1jay11WHdaaUppSUxPbkJoaXVtZGxsV1NPZlRsUVVrYzVsdkZ1UzJRNHA1dURsLUV3ZDQtU3JfSE5HYVBkQlBRSl9pYWFzNTV0a1pzbmJUaWpMUGk4Qk1lQURWZ0hlMDRkNEwxU0xFVERxSlIzWFM5OW9fZXI4LThOcVR2Z2dXSHVhTllIRVpfRDlnRlZWZm4yd19lWFdVWVRGaTlTVTJUY0FLMm1iNTNtM0c1ZzhPQjg5MjFZMmtpdHZnb0tGTmRWcTNqUnZYZ045VThWMWxfaTFLYWdFeTJJRDIzUE50OWRuSHRXcTVwbzFB?oc=5",
+      "title": "Pernod Ricard wirft Indien laut einem Reuters vorliegenden Schreiben vor, mit Zöllen und Beschlagnahmungen von Scotch in großen Mengen gegen das Handelsabkommen zwischen Indien und dem Vereinigten Königreich zu verstoßen - MarketScreener Deutschland",
+      "source": "gnews-ecom:at:de"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONjdaUG91YWY4YmhDdWdBYi1vdHkzdlFJLUlScUtGTVhudjBDVVZtTFJsUUtrZkZQZ1R2aEFDYkk3TzBwdUxPbHRLS1RUU0NNUW5WZDc0YXJ1WkZ1aDdjcWlPeS0ya0duTG9WQ0o2Rzl1Y0R3T1g5SmFLb0ZJYWVseDV2MTFQT3ZMVHFIMGticFY3eWtISU14MEdtRnZsWDhBb2FYd3VFNkMtS214OTM4?oc=5",
+      "title": "Pernod Ricard revoit les règles de visibilité de ses marques à l’heure de l’IA - La Revue du Digital",
+      "source": "gnews-ecom:fr:fr"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPd2drN2xqbVk5RzJGdG5kQkhqS3Y2TmdHaEtscldLNWdwaTU4TF9teVZWY013TThKdWhSNWxaeXpKQmxDMWZONlgycEh2MlU3bThHMEZwN0N0NjNvUDhWWFpvZDM4cDlrSmlFT3hSUVJKUjNNd2UzV3doc0dMX21IcUFiYTIxYWJIdlZiSXZXRlRnTnZjUUtLUkt6VHQzblkybmNMclJmSFRocTZWbXNJUktTYV9FZjBEZ3lXNkh1RUVYLUNfSEMwdzJmZVI5SFZRaXFfWFhxX2ZqdEp3Smh5Q25XMzNSY1pKQ3JFVm1YeXlkV2Y1Q1ZLRTJTOXpjWHFPdEFvU2xlQmQzWXRLYW5n?oc=5",
+      "title": "Pernod Ricard prépare la cotation de sa filiale en Inde, une opération qui pourrait atteindre 1 milliard de dollars - Le Revenu",
+      "source": "gnews-ecom:fr:fr"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbFpjRGd4Q3hNVlF3YnBQQi1DeGFFT2FnaThVMkNxNmlYd0ZFOFFRS3pxLUp4Wi1lTGNxaXZ4akh0SVJCZUtPYk5CaGJ1cnJxSVJRT1FubHRYeWs2LUtUTWFOUUs0RXo1N25aZm1JYTAxMk5wbVhnM1NtMUQxTWZseTUyR2VNLXJVYjZxck5SX1JvRVJHWmZPMGlvVW9xNjNpOHVhVkltQXdjazVRVC1NMThfTjdoRERCSHRQR1pjaTBTSXlmN3pTWTZHY2JRekpuMXg5bjZTYw?oc=5",
+      "title": "Pernod Ricard émet 6,1 millions d’actions nouvelles au titre de son dividende 2025/26 - Investing.com France",
+      "source": "gnews-ecom:fr:fr"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFlmSzZ6bVcyenMwellYTlRZMDJXS0dyZVNkRVFILWgtWGw0OWxHbTNhRjlkX2lPczhiY3lMUzFaZ1VjOGdLR1AxdTFncE9oaDJtcFQtNVRUVHZsOE41SF9WdDg2dnlieEdjWkdUZk9kMXhyR2pCWjVhcDgwdEc4cTBmQTBrNm1SWWdtbQ?oc=5",
@@ -475,18 +520,13 @@
       "source": "gnews-ecom:fr:fr"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0wxX25UWUZrT0gtSUNNY2hVcnBFY2NQNUNwaDl5dGctVXAtUTRYcU9MbFh3clRKS1p2bmlmWWZpc2JJbDhnWWgyLVdGaHVLZnlzZVlUckxmcXVqUFpaMjBfaHE2U3ROcWNiZjRJWWtMdmZqOWhZalhBSThia2NGcEV4a1ZlZ0ZDYXlzcEZ0N3ZUbjJyMUdQd2dqUUQwdjY3VzZJUlpDR09JM0RFNV9wTw?oc=5",
+      "title": "« Nous ne savons pas comment fonctionnent les IA », reconnaît le patron d’Anthropic - La Revue du Digital",
+      "source": "gnews-ecom:fr:fr"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSEt0cGpyWlZFTnRNQnQ1X0JZUlcwam1QVHZ6ZWRxdmRUQUxpWkJyQXRvNmFXVUV6Mk9HcVAxY1FkSGUxVnlNWEVGd2VQeThrYnBtNFh6dGRIUW5UbmVvbHV4aDRpemtMVGVYUGdZdWpvaUJPVUE2akxIcjRDWkFZbG43dWxTN2xqd01TTGVuSmdoZw?oc=5",
       "title": "Prévision de l’action Pernod Ricard : le cours devrait rester dans une fourchette sous la résistance à 71,57 € - Traders Union",
-      "source": "gnews-ecom:fr:fr"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSEtDRUZqRDExbVZyMm02aHpHUl9Kc3lLTmQzY0ZsRkJ1NW9hWV9uaUpVYjRYbkJIMkdKbVZJeW0yTXVQRzBWdFJtbnpEWS1tRXMwT1o4cTJZUndValBFWkNaLUluSlJ4Z2dTTzN6RkYwUnczVk56SlRyVm41MFFGUnhzSngzRjkzZXJfcWxmTkQzemVvMFlpSlNKSVJHMjUxOWJXR2JYNDc4UmZHemJSS0pCR203a29fY1E1WDJyWm03QnZCU3MwSQ?oc=5",
-      "title": "Lourde amende contre Meta de 275 millions € pour pratiques abusives dans la publicité en France - La Revue du Digital",
-      "source": "gnews-ecom:fr:fr"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckZocG9KN1h3dTVwNWdpbV9wOGdYZ1BINDhDNzh1LXl3WjBtXzFOOEt0aW5jSDVBNGNqa2RERGdXV3dvdDRiVnlhYkFUWXo5LXhHVDZ0R3lsNmRiQ2swYVVlV2s5V3JZX1c0QlVqUTVWdk8xdGJad25lTmMtUVRYcHI2NjYzOVVuamJMeDBTclI?oc=5",
-      "title": "Analyse technique de l’action Pernod Ricard : la hausse se heurte à une résistance à 72,08 € - Traders Union",
       "source": "gnews-ecom:fr:fr"
     },
     {
@@ -505,13 +545,33 @@
       "source": "gnews-ecom:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONUszd3FnbE9ueTE0Zmg2dEZWM01za1ZneFFHRC1Vc21qaDZLUTlYdG9XMW9lLWladnVRLU1RNW9UM0xHajdsOXZpRk5UVEJFNHJoanZrN2dDMkkzRm0ydHNscllKQTNlMldPTjd5OUtueGsxRVAtZHhGQnVtWUpwZGtoWTZVTzloTHo1VkVBbkg5dXFhQXVvWkZFbTZ0X1JXNEw5M183ZXJXQXRWR2F2S3RCUGJGamNBalNZOS01THRZTjBTbW5oSHN3NGdReGZkUUE?oc=5",
-      "title": "Pitch Update: Aldi, BMW, McCain, Starling, The Nerve, Omoda, Stannah and more - Campaign UK",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVkzX3pMaWlIQWRSUGl1UWdlM0lpcEw4UmRldEFCeWY1bUJEeTU0ZEw4Z1hQOFRhdGpIeG00ekx1Y3AyU0J2OU9YVGZPRWpwb3l1Z3ZkYXViaWRPMVowM1oxZHJyLTBMalBQSV9fa1hIa29ueHVmaWtLMWNWc201SWs3SkxLWGl2S0pKdGZwU21nN0Y5RjNSeG1DS1ZreXQydWc?oc=5",
+      "title": "Pernod Ricard: Result of the Option for Payment of the Balance of the FY26 Dividend in Shares - Yahoo Finance",
+      "source": "gnews-ecom:ie:en-IE"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN3FiY0pYSmZ0Nks1ZnBxX2h6TnlmT2MwLVBqdUN6TDVaUDBkaDVyQjZBWGRKcFVPeXpNNDloLVQ5S3dINEJSdGdSSERSVGhPSlo0V3FtdHF5RTJuczFESjloSWw0WXVGUFJSbXdNYTNpUnM2Q3lXY0hvOEsxYWl6RjlhWTFGX2RST1U2eVdQZjJyM3dTMDZha21WUGxTTXlEZnZTY2R3ck5WUzl0YjlWQlBpcm55MDhIVlo3S3diaXd4TTNuOXVyR2FRYktnbmV5a3RfOGNLTQ?oc=5",
+      "title": "A new look for Pernod Ricard’s Royal Salute Treasured Blend at Changi 1st relaunch with Lotte Duty Free - Moodie Davitt Report",
+      "source": "gnews-ecom:ie:en-IE"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWW5GaHJEY1k4LWlvMjVLYlZuelRoOGJGczlveDlWQUlIMmlmSE9Pcm05QXh1dlFhZzRKZERHS3M5M3V3OTJ2c1VnQmh5SjBodXNLemFxb1lDT0xzYlJDMWVTU3NzQzk3Z000YnV6WVJBQ0NsN3dfNU1UOFp3NGJLOUw5NG8wZTNNckxGaWZwNlIxZE4zZTNmWXIzT0Z2RGFVS3RhM3RrNXM5dVdPNmxCeUJQQTNjRXVNV2hhWXpHdnVaQVYwMjNuUm9xaHpMY0wyazBScUhYVWRZMTlNZVJqeDdWcnRFUTNQSmo2aUVqYnd4Y1lpQ3JBVEYzNjFCZw?oc=5",
+      "title": "DRI releases Pernod Ricard's bulk Scotch consignment against bank guarantee; future imports to require differential duty: Sources - https://www.indiagazette.com/",
+      "source": "gnews-ecom:ie:en-IE"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORWM4a2tRdGs5SXljVFJ3LWpKdXp5Ni1YY2IySkpMMVpESFJId3RNOVdYSzRkdUtYX01ib1lxbW1zcDh2Z2RMbU55QVljcU9veHpteWI2bGo3VzdMcWMteWI5S1pabUx5NGpXeTNOSndlU2x5VFRoQ3gwOG80VGE5R2c4TW0zMkNsNEpFbHdRQm4zM2ZyWDNrLWloVjAzT3dPRkEtY0dKTzMtZ1l3OXpDNnZaWTJZOWhtbE9ZTzBSSG41VHJIRlo4ZnpMQlhlOWZX?oc=5",
+      "title": "Pernod Ricard India Strengthens Board With Leadership From Consumer, Policy And Global Businesses - BW People",
       "source": "gnews-ecom:ie:en-IE"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2N6TVVNVF9jaWltMDREazc0dnpET3JucGVpQTFRUHY0MXRIOV9DWjBDUzJES3FuVjVkakQ1ZmlXb1l4VGlzLTNHV1RaTXYzTS16MjNDbVN1OGRLNXNoMTRCVndaeVBwN2tXWFp4SzN6OEFCeEhMMGxWckZwdjVwU0NfUQ?oc=5",
       "title": "Pernod Ricard India prepares filing for potential $1 billion IPO - Traders Union",
+      "source": "gnews-ecom:ie:en-IE"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX2ZMc2N5bUZ0a1hQSS12c3BMM29mTVVrZUZfeUU2WjhtZ2lOamNYRmhXVWhFUUhSbEhITm0tc0dYRHBnVVdLTE5hQUJWQmNvS3pFSWEzMndnSFJlLVplQTNNRTNzRjNNRF84UWFScnZkYUdaNUdYSEJGNklyQmZQemRpc1ZaMUo0dk1Da3BnSjN6S08tSWdId3liUGFRY0VvbWNheENjY0s1Zy1DOFpaS29CUU1sb0ZiN1ViNGE2bzh5dUFPYmYwVDNVNDNPNzRGSGpjVGlKRVotTDRvN0hMOFUtdnFGb2Fobmdiel930gHzAUFVX3lxTE8xWjJmdHpqOUhGOGE5X1VJNWdoOVRjSGEwb2ZWbXQ5UXdHakFXQldWS2pXa3A1Wmx3TmdBZ0ZLZkM5Y3pUa2VFX2xiN0NrZlBLZk5yZ1FpTTZzbkdUTzRJQkhoUVhmaHk0eS1fVXZyYnR6MUdYYkpyalFSTUhUMVVKVFVkVF9WbHktZEZ0Tk1LMUdFRzV6Tjg3VVZ5a0hYMWRhSWtCNHZpakI3a2ZQRVpnUXRVcEIyanV3TXU2eU8tNnVDcGgwZ1BmRUJXdFdEa2dKLWFGTnVNYVNPeVBkZE5DUUc0WjFvZURjc0ppQUZaanNvZw?oc=5",
+      "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December - ET Retail",
       "source": "gnews-ecom:ie:en-IE"
     },
     {
@@ -525,29 +585,24 @@
       "source": "gnews-ecom:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT0pGRFBRUGt6YlJsaEltSDRnRzljb0pPaDNmSDhNbkwyMlI1ZGlOcndnVERVaUFJVDlRaTYxY2ZVb3hiMTZyWWpORXVCNUZBa0VTVTAwSGVQa01QTFViTVBoeEpWa2JkNl8zU1Q2ZFVpdHhLVjJoTnZIZE80WnVUX2NwSmZIRTRRajdoaTFWQkpKQmV5ZXZzUlloR3BEMzRINVFiRV8yOF8xT3FEOUFPZ3pNbi1DbDRwNDUteWZEeFRRSzdEdnR2b1NtSk5YMkFuN3VJVEhLOUVULUZ1R1VCeTFB?oc=5",
-      "title": "Pernod Ricard India IPO: Royal Stag and Blenders Pride Maker May File Papers This Month for Up to $1 Billion Issue - Kotak Neo",
-      "source": "gnews-ecom:ie:en-IE"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZWh4Uk1GM2pEY1NmajZ6Nlhid1Rvb0psUVo0Z2EtZUhmb2NoQjR5c295akhqN1dORWFyamZqZUQ1Z1FuMUhLNlVsZDVXeHJOeWdHZF9oMzRJMkpoZGZfNWZPaG1UckJLbnJwY3FmSnhzdUZ6a2ZtdWZUdXlXS1hJRGtoZzAwMkhydThQa3pyR1paX255OXBpUUhsQW0tWk1ITWdRbG1PSy1YOEhmLWE2UW9ScTV6Yi1ZYlVWZVBUZkhmd1N2Rm9lelZCdWRhR2NmbWhNRWN4MnZtMWNqT1dpQWY4dGVjTzQwcW1mbWNtd2l0Z9IB9wFBVV95cUxORzVMa1hzT3N1bXNMcmwxYWFJV3M1eHQ1OEtNblhQbnFTcU1tTDVXUkZ6VjJUaTRwRE1KdmZ3bExKNVBKcXNSN2dnRW9nRjVPRzJOZDdQbUN4b3BDalhkdGstNVVwYTl1Yk92Nnc4UVY2dlhlME1YZDVkMlloNk1OOGcxOTFwTmE4azIyaVE1SlBRVHM3akFDeVhKa05yeU5qZXVGcF90ZDhyQXhxaXVHU1k1ejVkVXNRdjU0dm5LeklvRGpQU3d1YS1rYXEyandPZWN3aVJZWUwwN3F2dFJKSF81LS1kQ09PLTZ0LWlqUGttTjNyNlA0?oc=5",
-      "title": "Pernod Ricard India appoints full-fledged board ahead of its listing plans - ET Retail",
-      "source": "gnews-ecom:ie:en-IE"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMU9YQlJ4SnFfT3QzTUxqSWhhWFNzWnpOUHAzRlFBTEZLV3hoOHlub2NmVDRXYVNvQTdpN0lZdGJXOU1xck0xZ1BnejY4TEtuUzdrRE0wSGtpQWtwU2xEMTFrZVlrVG9qdWZaSWxFMXRtVkZOOFlrOS1KVFRyVkhlRFk4NDNMekhHOWZpQUdBVmlZQUl3Mnc?oc=5",
-      "title": "APPEX to showcase integrated production lines - PKN Packaging News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQVgtYVNwQUxwMXlJN2dPdEo4MzhBQTJIREl1cnpRamYwV3lGdW5Wc0lhWWdpU2plNHBIT1J1ekdEbFRyZmNhdktOeXlQbXJtdDcxRnJBMmR2a2NLLVdMZkt3QjF2OVpVV0ZUcmZxcGdaTXYxQlFadEpvZVV5X1JPVmQyTUVlMWs4WHd6WUw3QzZnQTZLUzd5Q1c0QjRabTQ0cXdORjVXYkJJQUltSmlmdFZwUEV5YkNJMzIxVWxxWkJJSGFxbTJUWjRSSmY?oc=5",
+      "title": "Pernod Ricard's Indian Unit Gears Up for December Filing of Draft IPO Documents - www.marketscreener.com",
       "source": "gnews-ecom:gb:en-GB"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMlZxTDcyMThMTmZIOUFxTTNrYmE4VzY2WmZCOEtpcUY4SFB2WHRQbllSZV93TzhvT09DTEJhOGFlZW55X0s5d3BLZjZpckU5enN1ejBCbFN5cmJLd1FvZTQ2UUZjWXBkOGpxZzhSVndhSTU4Nm1kdDk0c1VtZFpwMm1oeFU4cG43RFJhNFRtQmRTVzhVMU5hSlJubEtfbndlN0ZwZ2ZuWm1iUnBDT2UtZk82Wm92RzBpZE1zZTNkbkgxUXFnMDF6RA?oc=5",
-      "title": "Cyberattaque chez Nestlé, les données des salariés, des consommateurs et des partenaires touchées - La Revue du Digital",
-      "source": "gnews-ecom:fr:fr"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObTMwT0NFWWdxMnhQNWk4bV9yLTMzUVZ4SFA3ZkI5eWhTXzd0UUVKN1ZxZTZ4amxsd0syVzJJX1VEdmE1WDhYQWJxSGh0NEVOdVhDeTBJQjduX1g3WnNKQUl5WnRPdllIRUJxZzhsLWd0bDMtV29Od1o5d2ZObldwMEVLczdXcHBaZVhFUGUzcTFyeTg4MTg5NWJfTVNvYW9NWWZoUU9zSVFqamRtdVV4cEZ4UmNsazdPU0swc0FRYVB3aWJOcUdmTUJoeVJ1Vk0?oc=5",
+      "title": "Pernod Ricard India appoints five Non-Executive Directors to its Board - Exchange4Media",
+      "source": "gnews-ecom:gb:en-GB"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOS1N5U3o4SnotTnpzYVh1Y0V4elRCX1d5UXRaWmxtMWtldkZkMk1NNnliSDViczBkbzhfSGlWYzVFOEtRb1paMmF2d29ySFYyaWhXVXpOU0ZDX0dNVlFNclFsakVOVDM4TThJUXg5TERFV3pTUE81RmViQ1JWa2tMQ2I4akwtTHFRWEVNTmkwajZfZ0lDcFhKUDFvMXdjYzRfSlpLRDR1RGk2NWZyZGVPZTRWTzFKQ2VRMEF6MFFBaHdZT2xyclg0VnZ2cnBpZXdfTjdtRjctdlRhNElYYVc5Y1U5cHpWYklw?oc=5",
-      "title": "Pernod Ricard India Strengthens Board With Leadership From Consumer, Policy And Global Businesses - TradingView",
-      "source": "gnews-ecom:ie:en-IE"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdzh4aXl5VmFkR21vekQ3MS1ic1dnZDF6MFZIUDV6ejQwOXN5Y2RZeFh2cTR6dy05azFNb29RSXV2VUtDb2R5QXFhZnc4bDE2N0hMYVVBaHpDb3RQWDBFS08yQ2hlZzgtV2ZGUjRTbzg4cWNlM3g0dlJ4bHUybmlJSnRzdGpuT0FCak1LTkR1d2ZTMFFnY3ZRZmlUbk9GT01LcGtnN1dxUHZyai00UGJEWVpnSUszU0dQcEItVHR3LTNtaXl3QXgwUUw1Tk1US0tCM1c0THptdHnSAd8BQVVfeXFMTzE5alNsekJTQkhsYUpJSGh3U3dtMDFUUmlraXRTQ0xkOGdCbkJsMHdyc0xJVGxBTDhScEMtTzBCeHNhTGdnX1dZUXAxdnlrWnJvQXl3eEY2Q1VzekFrVnAtSGswLTl0MEgtMzhUbzc1cnNaSVRnVWs3ZUV0ajFsRXRqZmUxRzd3M2w1WHgtVWh5bnp5aDMwbzhLN3dYX0k5LXpRM0Fub2VvRkVJMDdQczFxVnJQSzk1R1pPSnoyUndRN1YySVJVSjVkanM1LWRpczdjdkdzU1dEWmN0M0FUdw?oc=5",
+      "title": "Pernod Ricard India appoints full-fledged board ahead of its listing plans - BusinessLine",
+      "source": "gnews-ecom:gb:en-GB"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU0w2Zy1aSGVpWUVxa0VtRUpPanJzTG5fMFZYN21sTjc5V0lhVHZzc3hWNmZSTmgtbVdGanptNVNNc2dGSk1fNmlrZXk2NkhSYzJQRWNhZFBvSGhGYU5IT3VXUVNYbl9oU29ESTNUaTJuNFpzNnphSEpuRmlDMDM2SUcySEs4dkZwd1VGcXJWQmRiMlF3NlFPR09waFNuSEZJZGhiQjNFM2xzakt6?oc=5",
+      "title": "Pernod Ricard anklagar Indien för brott mot handelsavtal med Storbritannien - Börsvärlden",
+      "source": "gnews-ecom:se:sv"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
@@ -555,18 +610,28 @@
       "source": "gnews-ecom:ie:en-IE"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT0pGRFBRUGt6YlJsaEltSDRnRzljb0pPaDNmSDhNbkwyMlI1ZGlOcndnVERVaUFJVDlRaTYxY2ZVb3hiMTZyWWpORXVCNUZBa0VTVTAwSGVQa01QTFViTVBoeEpWa2JkNl8zU1Q2ZFVpdHhLVjJoTnZIZE80WnVUX2NwSmZIRTRRajdoaTFWQkpKQmV5ZXZzUlloR3BEMzRINVFiRV8yOF8xT3FEOUFPZ3pNbi1DbDRwNDUteWZEeFRRSzdEdnR2b1NtSk5YMkFuN3VJVEhLOUVULUZ1R1VCeTFB?oc=5",
+      "title": "Pernod Ricard India IPO: Royal Stag and Blenders Pride Maker May File Papers This Month for Up to $1 Billion Issue - Kotak Neo",
+      "source": "gnews-ecom:ie:en-IE"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY3ppY3BnSE4wem1MYUNnZFFYTWFwaldWMGVyRzdCOWlxR243U0VnenpoZ3gxSkg0UFVxV3dlVTB3LU5fVkhRdnFObnNPUEx1MWtNV013NUV3dVZwSWV4NWFfMF9xTm1UaHgyWEdYYlV1Z1VGX1F5Nkk3QTdDRjM4VzZuX2VNQi0tZW42dEpPZlV5MTlMV1ZuV091NnJlM3oweW8yc3FZUzMxSDRCeUlHRzhIOG1ScUpqTDJnQVJtd19SZ0Z6Y0c3UDR3ZG5mejJxZmZ1QTNPbGtXTkpKQWc?oc=5",
+      "title": "Pernod Ricard : Result of the option for payment of the balance of the FY26 dividend in shares - www.marketscreener.com",
+      "source": "gnews-ecom:gb:en-GB"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckZocG9KN1h3dTVwNWdpbV9wOGdYZ1BINDhDNzh1LXl3WjBtXzFOOEt0aW5jSDVBNGNqa2RERGdXV3dvdDRiVnlhYkFUWXo5LXhHVDZ0R3lsNmRiQ2swYVVlV2s5V3JZX1c0QlVqUTVWdk8xdGJad25lTmMtUVRYcHI2NjYzOVVuamJMeDBTclI?oc=5",
+      "title": "Analyse technique de l’action Pernod Ricard : la hausse se heurte à une résistance à 72,08 € - Traders Union",
+      "source": "gnews-ecom:fr:fr"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KNHdLWkd2UUlSNWNkVDRQRnNGVTh6TDlBQXlDb0l3cUxnUjhIZzBOYmZiaE84MVNBaTRfcC1CRERoSU53Q3VsZFRfSnRwNU0xdDQ5YVY2SEVMSHFVOHRJREhOcjdiNlljUmpUNDVPelZabGhNbVgxXw?oc=5",
       "title": "Mi3's top 25 marketing stories of 2026: Privacy threat looms, redundancies ripple, AI disrupts brand discovery, creative compounds, CMOs switch categories, media efficiency gains emerge but where's effectiveness? - Mi-3.com.au",
       "source": "gnews-ecom:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZ2w4bWF0R0prbXZSVlhkbUFmQmp6Nnp1amRrY0toRXo1a0kxOTE0VWYxa3JnZVlfZ2MzY2lmdVMzRGtJeWVHZnVKTXNkS19KSjRxZkhOVEI3dmRfOUt4Qy1YUkRrSWpSLUp4VzBUUmJHRUNpS0FzYkJ4N1VEd3h4OTRuSGhBeUFaandYRFRNQ25kYjg5eHVtRFN0ZjdXR29KaHF4cTFBVkJLVGNwVzVMWnFNSjZmaGFJb1VZUUU0SkVXN0xqYW5mekFYdThiTzg0cGxqbzlHamxYUzNRZFhxc2FiTzQ0S3NEdjBUX0FuXy1MbXNvWlJ1d3ZvRGZaN0JYakZQRlR5SDNQeHN4UFQ3X2dPbGgtaHA5OThWeHdWcklKTGs?oc=5",
-      "title": "Pernod Ricard prépare l'introduction en Bourse de sa filiale indienne - Bourse Direct",
-      "source": "gnews-ecom:fr:fr"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTBvQVBXUXVLeU5KRXZlbVRMSV9HTkFfcE8tQ0xPNV83X0xiY3oxbkVpdHNYaldZaExSR0xGRGdJdzk0MFlpemZkdmFhNkt2N1NJT0ZFMVRTNEFwQmZJUDF3RlluM2tFeC1aVUlKM29uVW9GOFNIMi1oM0pqeDViNE1QeWVhdHVtd0tldWNxYXFUQ3VmVXdMY1J1WXdJZw?oc=5",
-      "title": "Monoprix mise sur Pinterest pour transformer le désir en achats - La Revue du Digital",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ0dXNXlEbzlubjVHZEVtTlR5TUJ1WE9OSmp6MW9Pck9xd0ZfVTNxQm1icjJuc1l1T0NRZjJrZkk1Q2hTWEk0VWdZTnN5NUdYVXFxc080NkdIVjJMYzBCWng1ZW9BeUpFWVRMd1o0a1JNT3RVa2NydDJjQ2xxN1pBM0dPUGVzY0FMVnluRHBUNmRxcHI4TjhUZVQ3VkZ3dl9WTnRIS1VJTm9PQ25yVUt3Y1ZnWW5NQmhXbVIwNFpnd25yZlJUX2tUeUV6UjVZYy02OGJmbkRaLUFGdlQ0X3FUMlFJTVNxdw?oc=5",
+      "title": "STMicroelectronics décroche un contrat de plusieurs milliards de dollars pour les lasers d’Amazon - Idéal Investisseur",
       "source": "gnews-ecom:fr:fr"
     },
     {
@@ -580,9 +645,14 @@
       "source": "gnews-ecom:es:es"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa09RYUx4OVpKQ3M1UGZUbmlCNmRNeU0wdjZfMTZuSEpIQXM3Rm94RnpBVkYxMVZjMW9oSlNCR0ViY3o3SW52dFFJbk1VZGY3bzRGOE02U284WXp6TDhWbmNmRUVEbVNhZFJSX0pEOHN2R3VSZkFOZ2p4TWliVHRmcW13UDRrSGl3cFVKYl93?oc=5",
-      "title": "L’action Pernod Ricard consolide, tandis que le momentum mitigé et les niveaux de survente limitent le risque de baisse - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONXk2VjlKckNUXzlSY2x2UTJwVEQzSXhER0ZkdkZqZHhRY0xQTVYzTmtzaVBqNUlnM01YNy1RN2gyc1A3MTVRSHRYdmNBVFdDUEVTMU5UVTB5Ymd3dXVva1lUdVh5eUoxcHhVRmZQalJyMVV6OXJSODFSTjN4aEJ4LXpnRDNQRmRqUU1ZNENXYw?oc=5",
+      "title": "Analyse technique de l’action Pernod Ricard : les échanges évoluent toujours dans une fourchette, près de la résistance à 73,46 € - Traders Union",
       "source": "gnews-ecom:fr:fr"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGpkU2FTbDJRZHhrQXJuRUxiLVVjWDBCeVl3UUs1X18yUU5rNUV5WWJ1ZjdFTUlkTkFKVGZrUkRhajgyOEZWalRxcnptaHdLeUJEdEtMTGFDU3RYWU9JZk9qUWg3NUROeXU0akVJd0I2MmwyZ3NIUmF0MlVEZ2VVQy00NXNVOE5EOExWYV93cThEVHd2ckozc0hJa2hsTDVKTm01Z255blNMVG50RVRUYm8yb1A4OFNGU2Zkd3NuN0o2OHNUMHRaTmZ5QQ?oc=5",
+      "title": "Pernod Ricard India appoints full-fledged board ahead of its listing plans - TradingView",
+      "source": "gnews-ecom:gb:en-GB"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtTGNUV0NjQldMUjhDWjNrdWdXdjFFM05LamZxLUxNWFl4NVpib1YtUlQ0NmVnQlJNM2ZNa29walNQaHZCc3RERkhDb0FBS0ZndEJGOEkyUUEwMUctQ1YyR3dyX0w?oc=5",
@@ -595,23 +665,13 @@
       "source": "linkedin:gnews:de:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQVVsWnEtQXhxZkNldDh0VTJzTWhLV1k2bGdLN1J1aUJpYjNtOTRMdkQxTkRVd1RDTWlpbzRVei1LazZHZTEyUUlEbHhOZDNlWWRwQmRXUEY4Nm5CU1F2alFYNzVDR09yOHF1cFVGTFR6Um8xTXNpT3N0aGJaNjJPcGdHdy1qeXc?oc=5",
-      "title": "Marketing Manager chez Uxanova Agency — Istres | LinkedIn Jobs - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGtYVWRWX2FVbWZVZmtGb2djRlp1T1pHUFl1REh5YXg5RDVldkZQTDVocVMxY0Q4N3RsdG5abjNWbXF5dnliS3BVUWM3ZVcwcnFfVTZVRFNIOEJIUFdPbUFDOUNYZkdhd3l3cVJzNDJpT1hxZnU0S01Xem55S2s3OVVQb2JDMXIwWmhpY09YQ1F2dWZlRmc?oc=5",
+      "title": "Product Management Manager chez Red Brick Equity — Paris et périphérie | LinkedIn Jobs - LinkedIn",
       "source": "linkedin:gnews:de:de"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12cGZ5X0g5NjZFYkt6NW9pSTFkXzNhYWFOUmRaRi1GS1hUNU1oRldOeWlMZUZqV0lvV0hZZEM2b3VmY044MGtFcWJzRmptN0lPcG9jbk1fU2ZVY3d4WmRwUg?oc=5",
       "title": "Gregory Denizou – Legal and compliance division - BCGE - Banque Cantonale de Genève - LinkedIn Schweiz",
-      "source": "linkedin:gnews:de:de"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnhKdXlrblA1YlRGVU8zWUZwY2NEbTJtWVNTSk1nRmJ2dDlBU2hlS2pzME9GeFMyZy1VSFNrT3o4M2J3T19UcU82enBIeExna0otbDk4V2NyelA0cEp6TWVRUXVZa2tVdEtIdlVKdHdncHA3VGxjU3k0SWNDLXVWeGtuQk1CTEppUGlfSUlMNm5KdVlVOHd3THJmMzZ3UjN4T3RHZUFHTmZpZlU?oc=5",
-      "title": "Deutscher Markt für Trockener Rotwein: Produkttypen und Anwendungen - LinkedIn",
-      "source": "linkedin:gnews:de:de"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjdFYkY5bnE4MklMam1HU0U3ek1vTlhqVVVMY2ZxNUVEdzk1Y3dfUUktb3hVcWhlU19RV0I2R2RFdGRaNDJ0aThwbUduaV9wMEM4dHZBZ05vdVZOQkVnRXc3RkpNM2dYbVcwcENObW1nV0Vpc0h2clF4UzlOMFppVG9yVEl5X0NJMVZVZ1ItTEFXakQ4TEYzd1EtQzZiVFoxOWh2S2FmX1pFWldJblE?oc=5",
-      "title": "Trockener Rotwein: Die 10 größten Anbieter und ihre Stärken - LinkedIn",
       "source": "linkedin:gnews:de:de"
     },
     {
@@ -630,18 +690,28 @@
       "source": "linkedin:gnews:de:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZnFwMmJDbFZnLWFaZ0RPaWRxbTZQel9OOEN2SXJBU1JpUktKT0VfZzFFZEVsUjVMdHFwRUx3MGlMaHllb2lFSHpqemUtekNvSjZvc1RlX1d6R01EMVVLWXhYLTdaNWJsNlhNRlRLdlRVR2RPWnFLVUd2ZDkzX3dWb1ltZmNBWS0wWko3WUwxVjdNX01QSGxWNEtwYXl2Uy16cGlsZnd4WWp6azFMSFE?oc=5",
-      "title": "Detaillierte Analyse des Marktes für Wein: Größe, Anteil und Prognose mit 8 % CAGR von 2026 bis 2033 - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTc0R1ZIN2QwYjREdG1QeDNLZzJ0SzdQSXdNbExHTjhRVms5ZkZadE90V2dFY2xST3NpeklpbFhwQ0hFZkJkcGpEQkpjRUxfMlRycm1YbG4zZ1RNUE5TZEhqSTAtRVgtek9aeWpJWFpxdlVxWDVqNzY5ZnZzYzFyb2h3X3lJS0tMZlFtRWFqU1NIR3lNeE1TaW8tYzF0WWtDcnBKQjZsYzlkelZxYnRuTnVFVFpvQQ?oc=5",
+      "title": "Prognose des Wachstums im Markt für Spirituosen herstellen: Größe, Umfang und CAGR von 14,2 % von 2026 bis 2033 - LinkedIn",
       "source": "linkedin:gnews:de:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWUZpMHNsZWhtTm45aGdjR0VEaFRJaXVPQlRUc0VDT3A5c01NYUx4WExNU0NVSlZ6SG5nTUFpOTExUUZvcko4dEt3NzBFZFJnSEFXeHlXenZtYWtsbnZvbGlNY1FoWTE3Wk9nUWN6dW1peXN4NC1tM182SGlMbWo2WmtWbEdTZkRQTEM3SXpFS2t0Y0dTamtUczZZelZndnhUMUxzNl84dmlfRFNCUC1iV09wOGJrcFFDS3hxdC1jZFBSMW1paHZGLQ?oc=5",
-      "title": "Pernod Ricard positioniert Lillet als moderne Spritz-Marke - LinkedIn",
-      "source": "linkedin:gnews:at:de"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnRiTmxqcU5PNTZmdkhvR3NDZjdSek1jRmF5MW9ZeUhJNTFGaWZteWJkT0c0SV9sRzVmTDEzQXdya3ZpRjEyemFydzdWODZkbzhzeWhxcS04ektaT3EzLUI3RTBHSEp3a3NMTjE4cThkVFVmRzdha2RlanVVTVJBMTJVY1ZDTkFORjVKRGR5QXJHRWNUTnJaUE1OSXNrLW9RRy1zSnNkTWxUa1hZSkxFaWFydEFZWDQ?oc=5",
+      "title": "Marktanalyse für Trockener Rotwein zur Untersuchung der Wachstumsaussichten der Branche und 10,3 % CAGR-Prognose von 2026 bis 2033. - LinkedIn",
+      "source": "linkedin:gnews:de:de"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGJweUxkYXpMb0xBc0F0WDh3X082NVRpc253S0h5ajc0OXQtRWpiOWRXdlpZb0lyakRKN3p2X2xYWXRQdklaRE1ZWlR5WDFHanR0STdWR2ZIVHY2bDJsbnJsVFBBZllHUFhEck9FdTJKWGJFcWMtVmhneThBMXpBemxOSTBRbTh4eS1hbU1RLXJEUEV5VmZKa2E2TXR5c2NsTkpDWldxeW1RSUZTMGVYZ0ZydUIybWRodzMwUjFyWmZFMnNWWHFXdjlXWENScFZrMGdv?oc=5",
+      "title": "Hand aufs Herz - als Gründer fällt es mir häufig schwer abzuschalten. Insbesondere im Urlaub bin ich immer wieder mit den Gedanken im Unternehmen. In den Weihnachtsferien ist das anders, denn unsere gesamte Branche steht still 🎅🏻🎆 Das macht es für m - LinkedIn",
+      "source": "linkedin:gnews:de:de"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYTVDbVU1eUhnYm1uZjNRdnE5NnktWGdBZ244RlRlXy10alZOcnkwcmY1Q3RTZWZDOWlVeHFnVFlLakdIcXFPSEhnbDBxN2luVHJzLTMzWFBZOENUeEl5cEVsQm4xXzhTRTVjU1dnVnE2M21GOTJxSHpBQ0NmT3o1X1pkdnBkTHgza3NveXZoV3M0dndxb2t2bXBrU1BDMFpwVHI2RlZrcWVyaGJl?oc=5",
       "title": "Hersteller für Irischer Whiskey: Ranking und Profile - LinkedIn",
+      "source": "linkedin:gnews:at:de"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeElYN1FQMDJOdFpEbFRXNEw0aUxxazNrMmc0RERiQW54MlljQmZlUzVkeERtclV5T3dEWmFKRk41bjViME5Dek03UkwwMEw2QTlIS09tcm93dDFoVWVBWVFad1dXNWhhQVQ1ZUVmVFl2N0V1Nk9zM0FlejJ6dTE5cV8xbGVvSFJ2cGVleXRyeTRUMjFrdTJHeU9n?oc=5",
+      "title": "Weltmarkt für Alkoholische Getränke: Marktanteile der führenden Anbieter - LinkedIn",
       "source": "linkedin:gnews:at:de"
     },
     {
@@ -650,13 +720,13 @@
       "source": "linkedin:gnews:at:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnRiTmxqcU5PNTZmdkhvR3NDZjdSek1jRmF5MW9ZeUhJNTFGaWZteWJkT0c0SV9sRzVmTDEzQXdya3ZpRjEyemFydzdWODZkbzhzeWhxcS04ektaT3EzLUI3RTBHSEp3a3NMTjE4cThkVFVmRzdha2RlanVVTVJBMTJVY1ZDTkFORjVKRGR5QXJHRWNUTnJaUE1OSXNrLW9RRy1zSnNkTWxUa1hZSkxFaWFydEFZWDQ?oc=5",
-      "title": "Marktanalyse für Trockener Rotwein zur Untersuchung der Wachstumsaussichten der Branche und 10,3 % CAGR-Prognose von 2026 bis 2033. - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjdFYkY5bnE4MklMam1HU0U3ek1vTlhqVVVMY2ZxNUVEdzk1Y3dfUUktb3hVcWhlU19RV0I2R2RFdGRaNDJ0aThwbUduaV9wMEM4dHZBZ05vdVZOQkVnRXc3RkpNM2dYbVcwcENObW1nV0Vpc0h2clF4UzlOMFppVG9yVEl5X0NJMVZVZ1ItTEFXakQ4TEYzd1EtQzZiVFoxOWh2S2FmX1pFWldJblE?oc=5",
+      "title": "Trockener Rotwein: Die 10 größten Anbieter und ihre Stärken - LinkedIn",
       "source": "linkedin:gnews:ch:de"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGJweUxkYXpMb0xBc0F0WDh3X082NVRpc253S0h5ajc0OXQtRWpiOWRXdlpZb0lyakRKN3p2X2xYWXRQdklaRE1ZWlR5WDFHanR0STdWR2ZIVHY2bDJsbnJsVFBBZllHUFhEck9FdTJKWGJFcWMtVmhneThBMXpBemxOSTBRbTh4eS1hbU1RLXJEUEV5VmZKa2E2TXR5c2NsTkpDWldxeW1RSUZTMGVYZ0ZydUIybWRodzMwUjFyWmZFMnNWWHFXdjlXWENScFZrMGdv?oc=5",
-      "title": "Hand aufs Herz - als Gründer fällt es mir häufig schwer abzuschalten. Insbesondere im Urlaub bin ich immer wieder mit den Gedanken im Unternehmen. In den Weihnachtsferien ist das anders, denn unsere gesamte Branche steht still 🎅🏻🎆 Das macht es für m - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lX0xNMjFURDloc3ZZa1ExWkRfQmZrS0V6bk9RQUExWmEyYTlQSXo1V0pzODVZNjI3T0VuUkpOM1JCSXdUSnVfcXNBblpaQkljcVRLWHA5SmV6OS1kMlZGS0hDX2RUSFE?oc=5",
+      "title": "Sarah Peterson (Baur) – Head of Trade Marketing at Perfetti Van Melle - LinkedIn Schweiz",
       "source": "linkedin:gnews:ch:de"
     },
     {
@@ -715,18 +785,13 @@
       "source": "linkedin:gnews:it:it"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORjA0Z0RteE01WEpWWWJmdk9WVlE5cmZEX2JIR2JSamFDSkE1ME5heHJZZWs4RDYzM1lrQjlGV0Jfak13Tlc4akl0Zm1vdHh4cDlMbTN1Q0V0YXhWclVjcjlWaGc0Nm5VYlpZaXljUHlFeVdtMVVtVDRzUDFUSDJoLTVXNzdUa2UwZWF3N0FvWEw2T2R0VmpQeHQ2Wi1qQTdFNzVxN0tn?oc=5",
-      "title": "Sales Director On Trade - Spirits presso Chaberton Professionals — Lombardia, Italia | LinkedIn Lavoro - LinkedIn Italia",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkZyVlAzVllsMTNhcFhOOTJ2WFJRNXlvUm82R0dVRGtlQTBSVmlqeW5UX1d2U1E3RmlEa3lYSmFzMTRoS3pibDFUSXF3bmZDdE5fMFlTZTZvOV9fOGpxR3hqMHpHWktKS1N1a2U5ZmljV2I1c2lDeEpJTzhNdF9fbmRyNGZaVVBzdWc?oc=5",
+      "title": "Dai massimi storici ai drawdown - LinkedIn Italia",
       "source": "linkedin:gnews:it:it"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pSWdYSHh0WW10RnFkS2dOSW9jSTV1dklhSW1KMVRUb2RfblMyNXphQzNNb19Ia1k4R3FpbEd1cWpFRm8zdUdGeXE0S0ZwVjh6T0xPc2RyUnp3QQ?oc=5",
       "title": "Danilo Iavernaro - LinkedIn Singapore",
-      "source": "linkedin:gnews:it:it"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjZlM0U2cW5ndVQ2UG9qWHM2aG51MWJnX3NWeHRZcU1wVXh1bDlQMzFHc2dRaXhSbTRoLXZJYVhIa1NWSDhmNk53cV91VEF2V3BaTC1GZ2hpYlVrdHJpS2dYRFExM2RnWnRWa3BZdC11LVp1VlBwYzJQQUhKX0ptdTdhYjJLdG9tMmFvQkwyRVk0OV9kcnAxWVlGTWZicjNwVWM0SnNiVUsxbVozR2FpNlVJYUFvNUJhQVVLVTRTN3AzTjJ2?oc=5",
-      "title": "🚀 Laura Boy diventa chief cultural & experiential officer con riporto ai ceo e un ruolo trasversale a tutte le realtà DUDE: Milano, London, Design, Things, Originals e Fondazione. Metterà a disposizione del gruppo l'esperienza costruita tra grandi eventi per i bra - LinkedIn Italia",
       "source": "linkedin:gnews:it:it"
     },
     {
@@ -765,11 +830,6 @@
       "source": "linkedin:gnews:es:es"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVEpuWW5FRjNUaGFnNU5oNDRFRjNRWGhESWpXSHhsVnFRNG1qRXVUM3hYRDNfS0NoQXBwVk1nTnRpU2R6QzYyYXFiX0tTSVoxdEtXTTFqeTViTzR0Y0NKakhaQXJMcDJ2LWVWYWljdjFCZHpwTzFIaUtiUnVoN2FwRFlNbjM4MVh6cHlrbXZIMjdId2dNa0pqOW1SZm1fbDktanVoSTc0eHhMX1RKSk92SXJyaFh3Uy1YT2hmT0lzYjZ4OXhCOUpsUFZzSEU3LVMyeVk0NDBUa1duOE91VjlsU3NFWE5rNDRjTkE0VkRYRm0?oc=5",
-      "title": "Día Internacional de las Personas con Discapacidad: reconociendo barreras, impulsando la inclusión 💙 En el marco del Día Internacional de las Personas con Discapacidad, en Pernod Ricard México abrimos un espacio de conversación para conocer de pri - LinkedIn",
-      "source": "linkedin:gnews:es:es"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdm5TM2dydGt4YlVrZlhTLU52Wk1zUWhTRHc3RUtHVjROaUhWZjNHbk9Cc3pOQjhMaGJfYl9Iem53SkEyN21NWnEwZ3hRUnRLMDNsMkJjcFFHXzlDbmxzaWF6RGZwU1lXM0ttSkgzSU5IV2l2dHNFV0ZMV3AtSGVQNFNIUXFyQlRY?oc=5",
       "title": "Descubre Campari Group - LinkedIn Perú",
       "source": "linkedin:gnews:es:es"
@@ -795,6 +855,16 @@
       "source": "linkedin:gnews:es:es"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0tUekphYlRkSVhYV3VWbURfVVpRT2FfN09BaW9FbTJsY1E0UDhGekp1bGVzcURCWm1BeGZRUlFlSHlDdGx0NS1IQlFQTjJ4QUdQV1R4aFNRWUhjRmNJdW10Y3I2TTJEQzNkQk4tWVNMV0RocFBpa2NnM2dlbjh4M0VidUpIUGtPQTRfNE9xZw?oc=5",
+      "title": "Descubre Moët Hennessy - LinkedIn México",
+      "source": "linkedin:gnews:es:es"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTVlrbDdzb2tWMXdrbzhMaHM3bDVFLWg5Ql9DT2xKX3lPUVkxQlNfdGx2WDRWanRVWFJjMmdidHRHWGEzX2ViSHhtcFV1amtoOTYxbGxNbWE5S25QQzVlRWptajl3OFhzaFJLXzdlbm11SUhpYVg4NmI3LVJCbmg4ejdXSkJrSDBuRDlPSUt5NVkxTHl0RllOUHJldE1ySzEtWWVxQXowVFM2NFJ3d09MTFEtbFRXT2MtQlFXNzVBUkNoazYzUUZablIxTQ?oc=5",
+      "title": "Elixirproducent Opius haalt drie miljoen euro op voor internationale groeiplannen - LinkedIn",
+      "source": "linkedin:gnews:nl:nl"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQTEtTks3Z3BLX2wyZFc0UkpDTDRVc1V4REg3UWZJTEwxQ2tWRVlMQ256c0V4YUxGUURMSTRocjA4QXh5bTg1ZV9qUGtrRjVNT0NKZ2hIVldhOWowT1VrSzlxaVdzWkM4c2wtaVlOa0JPamZINVNZVmo2XzRwMnhCNUJkRmZRNkJMVEo4MnJjTHZ3RmxKWEhFVGZyYTVDajh4MkEyV2lQYXdCenp4ZjZ4bnp0aVRTMzlwTl9mUEl5LXRJQQ?oc=5",
       "title": "Elixirproducent Opius haalt drie miljoen euro op voor internationale groeiplannen - LinkedIn",
       "source": "linkedin:gnews:nl:nl"
@@ -802,11 +872,6 @@
     {
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TTUc1bXVFb0N4SzdvZ0gyOHFzcExxb2RtMGJob2ZieDNORjBGSGJScjRWSzV2RlBGNVZoRllpaThmdDFiZEl5RlhVcDI1UzlrWV9hczZKWkI1VDVrUnBoN0ZR?oc=5",
       "title": "Elif Sue Dortok - Groningen, Nederland | Professioneel profiel - LinkedIn",
-      "source": "linkedin:gnews:nl:nl"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jVHpITjJ0dkFoWnNGNkJPMC1wMHU2Y0ZyVldaaUVJV2tpOWExcGZkQXBNMFVLSUdxQ3BjZ3lMVlZNOVd1YVpsQ0VmME4?oc=5",
-      "title": "Sanseeray van der Goot - Freelance Brand Partnerships & Experiential Marketing | Van strategie tot uitvoering | Brand Activations & Events voor lifestyle merken - LinkedIn",
       "source": "linkedin:gnews:nl:nl"
     },
     {
@@ -830,8 +895,8 @@
       "source": "linkedin:gnews:pl:pl"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nQzlXXzJJbW4zMzNkUFhDdDFRaXdyQlZ6aW5GTXI4LWVhLWUwSjBxT2p3UWhreW92emI0Vkx1VmRiS1RvQU9nbnBQMGNXeUhqTU9oR2RXV0JKUkUt?oc=5",
-      "title": "Maja Budzan – Uniwersytet VIZJA – Warszawa, Woj. Mazowieckie, Polska - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wbUpiY1hVOW9lemNPSXZLN01nNU84UlBRU1ZnS2UzOW1kbHVheUZYX1RfTlJtRlJVUWxvbk5Ia2Fnc1doQU03S0F1X3ZtSTF3Mjg5X2dKOGhjLW01WHNF?oc=5",
+      "title": "Maciej Melnik – Rejczel - LinkedIn",
       "source": "linkedin:gnews:pl:pl"
     },
     {
@@ -850,13 +915,18 @@
       "source": "linkedin:gnews:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNWtieU1ROXBpR0xpRTVUUTZrNGlfZVg2SFkwa01ST2p1M1lpelNTb2pFdDB2dFpXOTBENzM2c1FuelF3SnZBd2M1R01hQ1Q5aER4UDRrVTNRVTRteXB6M2JuRVl5bzl5N2hLX21pU1diY0JGc1BkaFdJaVlISVpuenlfdGhZeHJ2QndGd2RPYzd5M1lWaG9jbVBsVEl6RlpoUEpQWEFTdHFjNDBrWmFSNE45WkVxSHZHdUFXcWZkRVlhdkZKbXo0U0N3X2NhZ2hGeHIzTnFYbXV0dVc4MXF5ZXZrVVRmdXR5elZycHhOZ3gyRmxJV2E3a2d6aldjWGVZelZPTnQ5VFZJSjhyd3RhV3N3?oc=5",
-      "title": "Finance Analyst - Operations at Pernod Ricard — Sydney, New South Wales, Australia | LinkedIn Jobs - LinkedIn Australia",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWnlCR29OdWt6REctTk1RYlhVay1LN0hNX1RpT3FVLVc5bnk4TEZTWE9WVFRLTUg3dWwtdEhIOVo2UHNHUWNfM3JNR28yZ2V4MHUxNTdNMEM2Qkt3dXJIQ3U0SENfMlZKNVFrb1RHODc3Um9UdlNkM0VtajhiR01CbmNnalNTTHlUMi1CM2VsWFJCLXNQZnc?oc=5",
+      "title": "Customer Operations Executive at Pernod Ricard — London Area, United Kingdom | LinkedIn Jobs - LinkedIn",
       "source": "linkedin:gnews:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWnlCR29OdWt6REctTk1RYlhVay1LN0hNX1RpT3FVLVc5bnk4TEZTWE9WVFRLTUg3dWwtdEhIOVo2UHNHUWNfM3JNR28yZ2V4MHUxNTdNMEM2Qkt3dXJIQ3U0SENfMlZKNVFrb1RHODc3Um9UdlNkM0VtajhiR01CbmNnalNTTHlUMi1CM2VsWFJCLXNQZnc?oc=5",
-      "title": "Customer Operations Executive at Pernod Ricard — London Area, United Kingdom | LinkedIn Jobs - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVZzRWtCaDk3WDByejhmemZvX18wd1o5TnUwOEpJdHFlMDdRS3JlaHNvWEdqSWU2c00tQWFKUG1PMnZzSnFiRVJxVjFtREZONnd2SXdEYW10bG9zekxIQThpM191MTdQUk5aRkVoWmNjNXUxVXQtbHZxVWlXRVBReEVqV0sxLW5Xbzkwc0h4bmxNSHd3aDdkX3BSdnF6MW1fdGs5dDBQUTE3NHdI?oc=5",
+      "title": "[#THAILAND] A historic moment for music, culture, and conviviality in Asia! From December 11–13, 2026, Tomorrowland made its highly anticipated Asian debut at Wisdom Valley, Thailand bringing together 150,000 festivalgoers from 196 countries in an extra - LinkedIn",
+      "source": "linkedin:gnews:ie:en-IE"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdVFDNWRydHJCWmtTVnktYTBSbU1kdmdFbXExdVdCazg2MVdxd3Vqb3loZWpycnpmdHlaWjlEVV90V0t4TnhCQVVVZkZvWkhMVlJqUzgxMW1XMmlEMUhGaWdZM21hUkp3Y0YyV29BYXNXeEVnelhRWXViVHNUZkVIWnBhS2dlUzI4UUE?oc=5",
+      "title": "Processing Operator at Pernod Ricard — Fort Smith, AR | LinkedIn Jobs - LinkedIn",
       "source": "linkedin:gnews:ie:en-IE"
     },
     {
@@ -865,18 +935,18 @@
       "source": "linkedin:gnews:ie:en-IE"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUdoeXhJVzJCaFR2b2hncDMwR0RjSnA2TlgwMlgtY1hoTF9kclpnTkRTZUxVdVVhWDVQdTl2YXRSaEUxTjlDTXRsNVlWZGNsWUsyT3prNm1wT095MWdjZXQ1SjVZUEctNVVXYWlnRVAwRmllc1kwTE5JNVFMUlQ1eWc2UGNhSTY0NXdYTzJoaFBmUEFtWURxNDJtU2pRUEd1cy1YWnFQbFVteDNlOWhBNGZyemhuSlJB?oc=5",
+      "title": "Senior Finance Director, National Chains & Control States - LinkedIn",
+      "source": "linkedin:gnews:ie:en-IE"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRUJLdlhXaW1PSTFrM0ZEWllCd2FnZDdBV2FpY3FTeTVLSmJQdHBxZndrclJLbUFvalg2bDRWSjFfVVBOS3JJczVOU3B4SzA3bk1WUlpmUkY5dlZhQWQ4RW5Yb0VlY0oxZ1VIcnhCVnYxV1BjWTlWei1velVoR2RpWU9tam5TanVTUXZOZjY1Sjgxdw?oc=5",
+      "title": "Finance Analyst - Operations at Pernod Ricard — Sydney, New South Wales, Australia | LinkedIn Jobs - LinkedIn Australia",
+      "source": "linkedin:gnews:ie:en-IE"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakZ6ZzVFalpWU25uZEI4V0F0UzZaYlh5M09wRFZWODZXd056RXBrd3Fua3dfUEQ3Q3oteF9vdjhNcFBSd1NjX2wwNnoxd3JDRDloTGpXU2dxbXh1YmhhdUhhLVN2ZkM1RkdrNjg4WXZYVmJpUGFhY29KMnYzVnEtTGFkb1lOVG5RYklGOTVB?oc=5",
       "title": "Shared Services Manager at Pernod Ricard — Sydney, New South Wales, Australia | LinkedIn Jobs - LinkedIn Australia",
-      "source": "linkedin:gnews:ie:en-IE"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZzd5cE1lbnUteWQ3d25WcEgxdmp4UHlJd241dkFqbnBLNFlwbkxNOU1GZ0ppTDdmMzBycHltUF9KandtUTRLbUdwa05NaGJ4b1lfaG1KUmhWNUZtazd1T2lEUXBMVWNsWFRMN05mVE9nRTlhaldpOUJpN3lacm5WWVhwYVZPd0U1eXcxeWc5dWR2OUMxZlA0aE8yUUtlOEZ1TkR1TEY2M1BCZ1pud2U4SFVONDZWcm5v?oc=5",
-      "title": "From healthier soils and secure water tables to stronger rural livelihoods—Project Ankur Uday is taking home ‘CSR Project of the Year’ at the 8th IFCCI CSR Conclave & Awards 2026! Recognised for its community-led approach to regenerative agriculture, wat - LinkedIn",
-      "source": "linkedin:gnews:ie:en-IE"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaHNUVmNZOU1wcGpoM1V2eWlheGUzaGY4NVdfRE9LbTRRS3k1OGxEN09NTFJPbnY1cTA2SVRUY1RPMjVvREdzWGk1TTROR2hOVGwyS1ZTcDRoQ0E2SVRWWmZiSXFNQy1Ramp2bWw3azVNcy1ZUWFwSjBid3h2N0x3NGJiT0l4OWtqWDFONnFn?oc=5",
-      "title": "Senior Project Engineer at Pernod Ricard — Greater Glasgow Area | LinkedIn Jobs - LinkedIn",
       "source": "linkedin:gnews:ie:en-IE"
     },
     {
@@ -885,23 +955,23 @@
       "source": "linkedin:gnews:ie:en-IE"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUdoeXhJVzJCaFR2b2hncDMwR0RjSnA2TlgwMlgtY1hoTF9kclpnTkRTZUxVdVVhWDVQdTl2YXRSaEUxTjlDTXRsNVlWZGNsWUsyT3prNm1wT095MWdjZXQ1SjVZUEctNVVXYWlnRVAwRmllc1kwTE5JNVFMUlQ1eWc2UGNhSTY0NXdYTzJoaFBmUEFtWURxNDJtU2pRUEd1cy1YWnFQbFVteDNlOWhBNGZyemhuSlJB?oc=5",
-      "title": "Senior Finance Director, National Chains & Control States - LinkedIn",
-      "source": "linkedin:gnews:gb:en-GB"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSGg1SmdrcnpSZ015RmxzbTFSSkpmNXpyOU9MU1VHYm9pMWh6eUpFUjBqRHBQSUJVb2diT3pBbFVQMVFNS1NiUjZPQ3V5M2VHTzBVUl9OTUtkanVDaUpMVXlmZ2t1TkRGcTFmY2QxX0VGbkZtNlkzLUZfbVdjcW1LNElySXBwMG9hRlBjcnlVS3lfeGRHczJQWWowUXpzMlJIYWc0X29pSkZvOHBIOXBfZUNIQ2QwNkQ0QVlhR3NnRXJtc0lOUzlQaS13eWY5NEx0alNMZnJXN1dTcVo4VzU4bTM3ZDllMmZZR013M2MxZEZ3am50WTRvVWZzX19KQ2RUZVE?oc=5",
-      "title": "Senior Manager, Commercial Strategy at Pernod Ricard — New York City Metropolitan Area | LinkedIn Jobs - LinkedIn",
-      "source": "linkedin:gnews:gb:en-GB"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzdUeGxpYXM4UXBkV0xpX3g0aXp1MXdEZ1drbGVGOWJsTEhBVldsLWR6NE5SZ0c1eE4zQVppTC00UVp4WWlFS2RwRlB3M0ZGVmlwY1N5S1JUWlpIY3V3M2RRcFRmS1daOFFod1dDUy1DNE9UeHI2T3NwYng2NU5OcHZfeG13bDFTNVBxcnVuR05nYXM3Z2g5cnRjeDFqNVFjSlBnVFpCM2hreFNYckVSa3NMYm10aEozWFlYZVhR?oc=5",
       "title": "Two nights. Four stages. 24,000 festivalgoers. One unforgettable Chivas Regal takeover! 🔥 Chivas Regal brought the energy to Scream or Dance 2026, Indonesia’s biggest Halloween EDM celebration and a DJ Mag Top 100 global festival! 🎧 98 performers 🔥 - LinkedIn",
+      "source": "linkedin:gnews:gb:en-GB"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQekt0Slp6QlJTT0x4aWlmeWxLUTVCSEVkRzFvYzNXRFlVRlBYYlVjcWF3eFh3a2d0bkhxUHBZYUh0WXk0M0kzbkZRbDBMWkpzR2dESUdzamtzN1Z2Z0F0c09zeG9VMTNfWWJaNHBFc2lXOVBMdjE5eXgwZjJGSGJZWjlvMlBvMi1FU1UyVVVFN3ZaMjZfdlIzREdSd1FYbEg4REdPSmF2aU9MbHU3TFd5Y0ROWjY2TDZFcGc?oc=5",
+      "title": "Drink More Water 🤝 Our brands Trade shows like Bar Convent Berlin and Athens Bar Show are where bar trends are shaped, that’s why Drink More Water was there alongside our brands - showing how moderation is part of bar culture, starting with bartenders. - LinkedIn",
       "source": "linkedin:gnews:gb:en-GB"
     }
   ],
   "report_markdown": "",
   "report_used_sources": [
+    {
+      "url": "https://www.pernod-ricard.com/en/media/result-option-payment-balance-fy26-dividend-shares",
+      "title": "Result of the option for payment of the balance of the FY26 dividend in shares",
+      "source": "newsroom"
+    },
     {
       "url": "https://www.pernod-ricard.com/en/media/annual-combined-shareholders-meeting-20-november-2026",
       "title": "Annual Combined Shareholders’ Meeting of 20 November 2026",
@@ -945,11 +1015,6 @@
     {
       "url": "https://www.pernod-ricard.com/en/media/2025-general-shareholders-meeting",
       "title": "2025 General Shareholders' Meeting",
-      "source": "newsroom"
-    },
-    {
-      "url": "https://www.pernod-ricard.com/en/media/filing-pernod-ricard-s-202526-universal-registration-document",
-      "title": "Filing of Pernod Ricard’s 2025/26 Universal Registration Document",
       "source": "newsroom"
     }
   ],
